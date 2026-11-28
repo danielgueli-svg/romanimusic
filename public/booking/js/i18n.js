@@ -145,7 +145,7 @@
       "form.travel.note": "This can be changed in consultation.",
       "nav.bookAct": "Book an act",
       "form.country": "Country",
-      "form.alsoEmail": "You can also send an email. If you rather communicate by email, you can also send info at romanimusic.com",
+      "form.alsoEmail": "You can also write to info@romanimusic.com.",
       "footer.note": "A three-act booking desk in Amsterdam.",
       "act.marcia.quintet": "The group can also be booked as a quintet with Christiaan van Hemert on violin. He plays as a guest with the Rosenberg Trio, and he made the La Pompe Live app."
     },
