@@ -65,7 +65,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "02",
         "title": "What the songs are for",
         "paragraphs": [
-          "The Finnish heritage register describes Kaale song as an oral and living tradition whose centre is the Romani home and family. Singing could earn money, but it was first of all a way to keep an identity and a tool for getting through life. New songs and singing styles are still learnt by ear within the family.",
+          "The Finnish heritage register describes Kaale song as an oral and living tradition whose centre is the Romani home and family. Singing could earn money, but it was first of all a way to keep their identity and a tool for getting through life. New songs and singing styles are still learnt by ear within the family.",
           "The songs speak of markets and horse trading, of loved ones, of advice and instruction, and of the strength of one’s own family. Hilja Grönfors lists love, travelling, imprisonment and longing, and two named kinds: market songs (markkinalaulut) and songs of the might of a large family (mahtilaulut). Songs in Romani are protected communication within the community. Songs in Finnish may also carry euphemisms that only Romani listeners can read, so that an outsider often cannot tell what a verse means.",
           "The register also notes that the rhymed Finnish songs the Kaale took on, among them the sleigh songs (rekilaulut) sung on long winter journeys, were kept in the Romani community much longer than in the majority population, and were sung in a distinctive way."
         ]
@@ -76,7 +76,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "title": "Collecting the songs",
         "paragraphs": [
           "As the Kaale travelled less, many songs and their words began to fade, and the melodies began to change. Hilja Grönfors saw this at a Romani language teacher course in 1996. The twelve students were all musical, but none could sing even one song from beginning to end. She decided not to keep the songs she knew to herself.",
-          "After the course she drove across Finland in her own car and met older men and women from many Romani families. She played guitar in their homes and at gatherings, and drew the songs out of them. She wrote the words down by hand and kept the melodies in her memory, because she did not read musical notation. The result is recordings of about 130 songs, some of them notated at the Sibelius Academy and published in two songbooks (Uniarts Helsinki). In 2005 she was named Master Folk Singer at the Kaustinen Folk Music Festival."
+          "After the course she drove across Finland in her own car and met older men and women from many Romani families. She played guitar in their homes and at gatherings, and drew the songs out of them. She wrote the words down by hand and kept the melodies in her memory, because she did not read musical notation. The result is recordings of about 130 songs. Some of them were notated at the Sibelius Academy and published in two songbooks (Uniarts Helsinki). In 2005 she was named Master Folk Singer at the Kaustinen Folk Music Festival."
         ]
       },
       {
@@ -85,7 +85,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "title": "The public stage",
         "paragraphs": [
           "According to the researcher Risto Blomster, the Kaale became visible as musicians in Finland only around the turn of the twentieth century. After the Second World War the old travelling life largely ended, and music became a possible career for more Kaale (FMQ, 2016).",
-          "Tango and iskelmä (Finnish schlager) became the main public route, and they were male-dominated. The tango singer Olavi Virta was influenced by the Romani singing style, and Romani singers followed him. Some of the first chose to Finnishise their names: Allan Isberg became Markus Allan and Taisto Lundberg became Taisto Tammi. Anneli Sari is the notable exception among women. Kai Åberg sees tango as a folk-style continuation of Romani song, because tango lyrics often deal with loss, loneliness and longing, and their restrained words suit Romani singers.",
+          "Tango and iskelmä (Finnish schlager) became the main public route, and they were male-dominated. The tango singer Olavi Virta was influenced by the Romani singing style, and Romani singers followed him. Some of the first chose to Finnishise their names: Allan Isberg became Markus Allan and Taisto Lundberg became Taisto Tammi. Few female Romani singers were in the public spotlight; Anneli Sari is the notable exception (FMQ, 2016). Kai Åberg sees tango as a folk-style continuation of Romani song, because tango lyrics often deal with loss, loneliness and longing, and their restrained words suit Romani singers.",
           "In the 1960s Romani music also became more visible through bands such as Hortto Kaalo, which spoke for better social conditions. Their protest song Miksi ovet ei aukene meille? means “Why are the doors not opening for us?”. Åberg says that bands like this consciously strengthened their Romani identity by borrowing from Romani music in other countries. Christian music is another strong genre in the community (FMQ, 2016)."
         ]
       }
@@ -103,7 +103,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "01",
         "title": "Names",
         "paragraphs": [
-          "The minority is called romanifolket/taterne in the official Norwegian texts. Members of the group disagree about whether “tater” or “romanifolk” should be used, so the Norwegian education authority uses both. Reisende and vandriar are other names the group uses. People who travelled and lived in boats are called kystreisende (coastal travellers). The education authority assumes that several thousand people of the group live in Norway today (Utdanningsdirektoratet)."
+          "The minority is called romanifolket/taterne in the official Norwegian texts. Members of the group disagree about whether “tater” or “romanifolk” should be used, so the Norwegian education authority uses both. Reisende and vandriar are other names the group uses. People who travelled and lived in boats are called kystreisende (coastal travellers). The education authority estimates that several thousand people of the group live in Norway today (Utdanningsdirektoratet)."
         ]
       },
       {
@@ -111,7 +111,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "02",
         "title": "Music in the travelling life",
         "paragraphs": [
-          "The first records of the group in the Nordic countries date from the sixteenth century. The first arrivals were well received, and that changed with the Reformation in 1536, when the king issued the first expulsion orders. In summer families travelled by horse and cart and in winter by sleigh, sold goods and offered craft work from village to village, and in winter often slept in farmers’ barns and lofts.",
+          "The first records of the group in the Nordic countries date from the sixteenth century. The first arrivals were well received, and that changed with the Reformation in 1536, when the king issued the first expulsion orders. In summer families travelled by horse and cart and in winter by sleigh. They sold goods and offered craft work from village to village, and in winter often slept in farmers’ barns and lofts.",
           "The Norwegian education authority states that music and song were and are important to the group. Folk musicians (spellemenn) of travelling families were popular across the country and helped to shape and preserve Norwegian folk music (Utdanningsdirektoratet)."
         ]
       },
@@ -121,7 +121,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "title": "State policy",
         "paragraphs": [
           "The child welfare law of 1896 made it possible for the authorities to take children from travelling families, and the vagrancy law of 1900 made the travelling life a crime. From 1897 the state left the work of making the group “Norwegian” to a private association, best known as Norsk misjon blant hjemløse. It ran children’s homes, schools and labour colonies with the stated purpose of wiping out Romani/tater culture. At least 1,500 children were taken from their parents.",
-          "More than a hundred families were sent to the Svanviken labour colony in Nordmøre. Under threat of losing their children, they were forbidden to speak Romani, wear traditional clothes or practise traditional crafts, and could not receive visits from relatives. The mission’s work at Svanviken lasted until 1989. The authorities also sterilised members of travelling families. The education authority gives at least 125 under the sterilisation law of 1934 up to 1977, and says others were sterilised without legal basis (Utdanningsdirektoratet)."
+          "More than a hundred families were sent to the Svanviken labour colony in Nordmøre. Under threat of losing their children, they were forbidden to speak Romani, wear traditional clothes or practise traditional crafts, and could not receive visits from relatives. The mission’s work at Svanviken lasted until 1989. The authorities also sterilised members of travelling families. The education authority gives a figure of at least 125 under the sterilisation law of 1934, up to 1977, and says others were sterilised without legal basis (Utdanningsdirektoratet)."
         ]
       },
       {
@@ -130,7 +130,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "title": "Apology and the present",
         "paragraphs": [
           "Norwegian authorities apologised officially in February 1998. A commission led by Knut Vollebæk reported in 2015 that state policy towards the Tater and Romani people had been, in his words, “totally misguided and detrimental”, and that the 1998 apology had been weak and had not reached the Norwegian or the Romani public. The government issued a new apology on 1 June 2015 (Norway’s News in English).",
-          "The Glomdalsmuseet in Elverum has a department called Latjo Drom for documentation and presentation of the culture, and Romanifolkets Landsforening, later renamed Taternes Landsforening, was founded in 1995 (Utdanningsdirektoratet). When Elias Akselsen, whose songs are on the style page above, received Arts Council Norway’s honorary award in 2023, he called it “a rehabilitation for the whole Romani people” (translated from Norwegian; Kulturdirektoratet)."
+          "The Glomdalsmuseet in Elverum has a department called Latjo Drom for documentation and presentation of the culture. Romanifolkets Landsforening, later renamed Taternes Landsforening, was founded in 1995 (Utdanningsdirektoratet). When Elias Akselsen, whose songs are on the style page above, received Arts Council Norway’s honorary award in 2023, he called it “a rehabilitation for the whole Romani people” (translated from Norwegian; Kulturdirektoratet)."
         ]
       }
     ]
@@ -140,7 +140,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
     "catalog": "13",
     "traditionSlug": "romanichal-traveller",
     "title": "Romanichal and Traveller song: arrival, names and where to listen",
-    "lede": "The song rooms of English Romanichal and of Irish and Scottish Travellers sit on different histories. This chapter gives the first records of the Romani side and points to the recordings.",
+    "lede": "The songs of English Romanichal and of Irish and Scottish Travellers rest on different histories. This chapter gives the first records of the Romani side and points to the recordings.",
     "sections": [
       {
         "id": "records",
@@ -172,7 +172,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "04",
         "title": "Where to listen",
         "paragraphs": [
-          "Mike Yates recorded Mary Ann Haynes and other English Gypsy singers in the 1970s for the Topic album Songs of the Open Road (1975). Her “The Young Officer” was reissued in 1998 on The Voice of the People, volume 11, My Father’s the King of the Gypsies. Volume 22, I’m a Romany Rai (2012), is an anthology of songs by southern English Gypsy traditional singers (Mainly Norfolk).",
+          "Mike Yates recorded Mary Ann Haynes and other singers in the 1970s for the Topic album Songs of the Open Road (1975). Her “The Young Officer” was reissued in 1998 on The Voice of the People, volume 11, My Father’s the King of the Gypsies. Volume 22, I’m a Romany Rai (2012), is described by Mainly Norfolk as an anthology of songs by “southern English Gypsy traditional singers”.",
           "The Vaughan Williams Memorial Library in London holds the collection described on the transmission page. Its project Gypsy and Traveller Voices in Music Archives commissioned a free resource by the Romani writer Dr Jo Clement, with QR codes linking to digitised recordings of Romani and Traveller singers (The Conversation, 2024)."
         ]
       }
@@ -183,7 +183,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
     "catalog": "14",
     "traditionSlug": "kalbelia",
     "title": "Kalbelia: from the village door to the festival stage",
-    "lede": "The Kalbelia dance is a snake handlers’ tradition that reached public stages in the twentieth century. This chapter follows how, and what its best-known dancer says about the name.",
+    "lede": "The Kalbelia dance is a snake handlers’ tradition that reached public stages in the twentieth century. This chapter follows how that happened, and what its best-known dancer says about the name.",
     "sections": [
       {
         "id": "occupation",
@@ -218,7 +218,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
     "catalog": "16",
     "traditionSlug": "german-sinti-song",
     "title": "Schnuckenack Reinhardt and Musik deutscher Zigeuner",
-    "lede": "How a Sinti violinist from Weinsheim came to put the family dance music of German Sinti on the concert stage in the late 1960s. The jazz circuit that grew from it is kept on Gypsy Jazz Hub.",
+    "lede": "This chapter follows how a Sinti violinist from Weinsheim came to put the family dance music of German Sinti on the concert stage in the late 1960s. The jazz circuit that grew from it is on Gypsy Jazz Hub.",
     "related": [
       {
         "slug": "gypsy-jazz",
@@ -231,7 +231,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "01",
         "title": "A meeting at Lourdes",
         "paragraphs": [
-          "In 1966 Schnuckenack Reinhardt was noticed at a meeting of Gypsy families at the pilgrimage town of Lourdes by the music agent Siegfried Maeker, who was not Sinto. The guitarist Daweli Reinhardt later said that Maeker had heart and understanding for the music, spoke the family’s language, and that without him the musicians would still be playing the same dance music as before. Maeker proposed that Reinhardt put together an ensemble (SWR2, 2009).",
+          "In 1966 Schnuckenack Reinhardt was noticed at a meeting at the pilgrimage town of Lourdes by the music agent Siegfried Maeker, who was not Sinto. The guitarist Daweli Reinhardt later said that Maeker had heart and understanding for the music, spoke the family’s language, and that without him the musicians would still be playing the same dance music as before. Maeker proposed that Reinhardt put together an ensemble (SWR2, 2009).",
           "Reinhardt first formed a band of fourteen. Its first and only concert was on 4 May 1967 in the Gürzenich in Cologne. In his own account the fee for fourteen players was too high, so he formed a quintet instead (SWR2, 2009)."
         ]
       },
@@ -240,7 +240,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "02",
         "title": "The quintet",
         "paragraphs": [
-          "The quintet had five players, all on string instruments, and no drums. Daweli Reinhardt later compared that line-up to Django Reinhardt’s Quintette du Hot Club de France, which had a violin, guitars and a double bass (SWR2, 2009). Its concerts in Heidelberg began in November 1967 (Django Station). In 1967 and 1968 it also played at the Waldeck festival (SWR2, 2009).",
+          "The quintet had five players, all on string instruments, and no drums. Daweli Reinhardt later compared that line-up to Django Reinhardt’s Quintette du Hot Club de France, which had a violin, guitars and a double bass (SWR2, 2009). The quintet’s concerts in Heidelberg began in November 1967 (Django Station). In 1967 and 1968 it also played at the Waldeck festival (SWR2, 2009).",
           "The first album, Musik deutscher Zigeuner, was recorded on 23, 24 and 25 November 1968 at the Da Camera studio in Heidelberg and released in February 1969. A French review describes its programme as Django’s hits, standards and traditional pieces, some sung in Romani (Django Station).",
           "Reinhardt described the mixture himself: jazz as the direction, with swing valses, folklore, a touch of Hungarian Gypsy tune with csárdás, Romanian and French musette (SWR2, 2009; translated from German). The archive files the folkloric side here. The jazz side is on Gypsy Jazz Hub."
         ]
@@ -250,7 +250,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "03",
         "title": "After the first quintet",
         "paragraphs": [
-          "On his hundredth birthday in 2021, Deutschlandfunk Kultur credited him with part of the reason why Sinti culture became known again in Germany."
+          "On the centenary of his birth in 2021, Deutschlandfunk Kultur credited him as part of the reason that Sinti culture became known again in Germany."
         ]
       }
     ]
@@ -273,7 +273,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "01",
         "title": "The bands",
         "paragraphs": [
-          "In Slovakia, the Slovak Roma (servike Roma) and the Hungarian Roma (ungrike Roma) made instrumental music for non-Roma communities as a characteristic trade. They had an important part in the string and cimbalom bands of the territory, more strongly from the eighteenth century. Ethnomusicologists have studied these bands systematically since the 1950s (Jana Ambrózová, habilitation lecture, 2022).",
+          "In Slovakia, the Slovak Roma (servike Roma) and the Hungarian Roma (ungrike Roma) made instrumental music for non-Roma communities as a characteristic trade. They had an important part in the string and cimbalom bands of Slovakia, more strongly from the eighteenth century. Ethnomusicologists have studied these bands systematically since the 1950s (Jana Ambrózová, habilitation lecture, 2022).",
           "Ambrózová says that the bands changed with their audiences. From the 1960s, and much more from the 1990s, their repertoire, instruments, social roles and place in village life changed. Nuska’s study of Klenovec and Kokava compares how the musicians there teach and learn inside their own community with the Slovak system of music education, and describes how the two differ (Petr Nuska, 2015)."
         ]
       },
@@ -426,7 +426,7 @@ export const TRADITION_PATCHES: Record<
 > = {
   "romanichal-traveller": {
     extraAbout: [
-      "Collectors heard this singing early. In 1907 Cecil Sharp heard the Romani Gypsy singer Betsy Holland in Devon. He wrote: “Talk of folk-singing! It was the finest and most characteristic bit of singing I had ever heard.” (Quoted in Marsh, Wettermark and Hore, The Conversation, 2024.)",
+      "Collectors heard this singing early. In 1907 Cecil Sharp heard the Romanichal singer Betsy Holland in Devon. He wrote: “Talk of folk-singing! It was the finest and most characteristic bit of singing I had ever heard.” (Quoted in Marsh, Wettermark and Hore, The Conversation, 2024.)",
       "Phoebe Smith was born in Faversham, Kent, in 1913, a daughter of the Scamp family, and grew up picking fruit in Kent. She learned many of her songs from her elder sisters and from her uncle Oliver Scamp, a horse dealer. She later settled near Woodbridge, Suffolk. Peter Kennedy recorded her at home in Melton in July 1956. Shirley Collins first heard “A Blacksmith Courted Me” in Phoebe Smith’s singing and recorded her own version in 1963 (Mike Yates for the East Anglian Traditional Music Trust; Mainly Norfolk).",
       "Mary Ann Haynes, the daughter of a horse dealer, travelled to fairs with her father as a girl and later settled in Brighton, where she sold flowers. Mike Yates recorded her from 1972. In his 1985 notes he wrote that she gave him close to a hundred songs, and that she died in 1977. Her songs include “All Through Mi Rakli”, a short song in Anglo-Romani that Yates describes as one English Gypsies kept to themselves (Topic 12T253 and 12TS395 notes).",
       "Martin Carthy learned “Georgie” from a 1974 field recording of Levi Smith, whose family was the source of many songs now sung on the folk scene (The Conversation, 2024). Jasper, Levi, Phoebe and Wiggy Smith and Mary Ann Haynes appear together on Songs of the Open Road (Topic, 1975), recorded by Mike Yates.",
@@ -489,9 +489,9 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
   "nikolic-lakatos": {
     "history": [
       "Ruža Nikolić-Lakatos (1945–2022), Austrian Lovara singer. Hemetek; ICH Austria 2011.",
-      "The Lovara take their name from an old trade: Lovara means horse-traders. According to the Austrian UNESCO Commission they came to what is now Austria about 150 years ago from Slovakia and Hungary, and settled around Vienna and in Burgenland. Under National Socialism most of them were murdered, and the oldest generation, which carried the language and the songs, was hit hardest. After the war many families hid that they were Roma, and in many Romani was no longer passed on as the mother tongue.",
+      "The Lovara take their name from an old trade: Lovara means horse-traders. According to the Austrian UNESCO Commission they came to what is now Austria about 150 years ago from Slovakia and Hungary, and settled around Vienna and in Burgenland. Under National Socialism most of them were murdered, and the oldest generation, which carried the language and the songs, was hit hardest. After the war many families hid that they were Roma, and in many families Romani was no longer passed on as the mother tongue.",
       "Lovara songs fall into two main kinds, the slow lyrical song and the dance song, and new ones are still made. The commission names Mongo Stojka, Ceija Stojka and Ruža Nikolić-Lakatos among the outstanding singers. In 2011 the songs of the Lovara were entered on Austria’s list of intangible cultural heritage, on her initiative.",
-      "The Music and Minorities Research Center in Vienna describes her as repeatedly an “ambassador of Romani culture”, whose career mirrors the Roma movement in Austria. She wrote the “Oberwart Song”, Phurde bajval phurde, five days after the bomb attack in Oberwart. Ursula Hemetek followed her work for more than thirty years, and the centre holds over 100 hours of recordings, the first from 25 October 1989. The Phonogrammarchiv of the Austrian Academy of Sciences holds others, some from as early as 1960. A digital exhibition, Ružake gila, built with her family in 2023–2025, presents selected songs with recordings, words and translations."
+      "The Music and Minorities Research Center in Vienna writes that she repeatedly appeared as an “ambassador of Romani culture”, and that her career mirrors the Roma movement in Austria. She wrote the “Oberwart Song”, Phurde bajval phurde, five days after the bomb attack in Oberwart. Ursula Hemetek followed her work for more than thirty years, and the centre holds over 100 hours of recordings, the first from 25 October 1989. The Phonogrammarchiv of the Austrian Academy of Sciences also holds recordings of her, including some from as early as 1960. A digital exhibition, Ružake gila, built with her family in 2023–2025, presents selected songs with recordings, words and translations."
     ]
   },
   "monje": {
@@ -1291,16 +1291,16 @@ export const NEW_ARTISTS: Record<string, unknown>[] = [
   {
     "slug": "betsy-holland",
     "name": "Betsy Holland",
-    "role": "Voice — English Gypsy song",
+    "role": "Voice — English Romanichal song",
     "country": "England (Devon)",
     "traditionSlug": "romanichal-traveller",
-    "bio": "A Romani Gypsy singer heard by the collector Cecil Sharp in Devon in 1907. Sharp wrote: “Talk of folk-singing! It was the finest and most characteristic bit of singing I had ever heard.” No dates of birth or death are filed here. Her photograph is held by the Vaughan Williams Memorial Library (The Conversation, 2024)."
+    "bio": "A Romanichal singer heard by the collector Cecil Sharp in Devon in 1907. Sharp wrote: “Talk of folk-singing! It was the finest and most characteristic bit of singing I had ever heard.” No dates of birth or death are filed here. Her photograph is held by the Vaughan Williams Memorial Library (The Conversation, 2024)."
   },
   {
     "slug": "phoebe-smith",
     "name": "Phoebe Smith",
     "years": "1913–2001",
-    "role": "Voice — English Gypsy ballad and lyric song",
+    "role": "Voice — English Romanichal ballad and lyric song",
     "country": "England (Kent, Suffolk)",
     "traditionSlug": "romanichal-traveller",
     "bio": "Born in Faversham, Kent, a daughter of the Scamp family. She learned many songs from her elder sisters and from her uncle Oliver Scamp, and later settled near Woodbridge, Suffolk, with her husband Joe, a scrap dealer who played the fiddle. The BBC recorded her brother Charlie Scamp in the early 1950s, and he named her, which brought her to the attention of collectors. Peter Kennedy recorded her at home in Melton in July 1956, including “A Blacksmith Courted Me”, which Shirley Collins learned from her. Paul Carter and Frank Purslow recorded her in 1969 for the LP Once I Had a True Love. Mike Yates said that only the Scottish Traveller Jeannie Robertson could rival her among female singers he had heard (East Anglian Traditional Music Trust; Mainly Norfolk)."
@@ -1309,7 +1309,7 @@ export const NEW_ARTISTS: Record<string, unknown>[] = [
     "slug": "mary-ann-haynes",
     "name": "Mary Ann Haynes",
     "years": "d. 1977",
-    "role": "Voice — English Gypsy song; flower seller",
+    "role": "Voice — English Romanichal song; flower seller",
     "country": "England (Brighton, Sussex)",
     "traditionSlug": "romanichal-traveller",
     "bio": "The daughter of a horse dealer, she travelled to fairs with her father as a girl and later settled in Brighton, where she sold flowers. Mike Yates recorded her at her home in Brighton from 1972 and said that she gave him close to a hundred songs, and that he had probably not scratched the surface of her store. Her recordings appear on Songs of the Open Road (Topic, 1975) and Sussex Harvest (Topic, 1975). They include “All Through Mi Rakli”, a short Anglo-Romani song that Yates describes as one English Gypsies kept to themselves. She died in 1977 (Topic sleeve notes by Mike Yates; Mainly Norfolk)."
