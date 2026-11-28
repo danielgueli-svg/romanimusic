@@ -37,7 +37,61 @@ export type NewChapter = {
 // Chapters that did not exist in the generated data. Each one is shown under
 // "History" on its style page and at /history/<slug>. They are not listed on
 // the history index (HISTORY_INDEX_SLUGS in catalog.ts is unchanged).
-export const NEW_CHAPTERS: NewChapter[] = [];
+export const NEW_CHAPTERS: NewChapter[] = [
+  {
+    "slug": "kaale",
+    "catalog": "12",
+    "traditionSlug": "kaale",
+    "title": "Finnish Kaale song: the road, the rules and the public stage",
+    "lede": "The Kaale have lived in Finland for about five hundred years. Their songs were kept inside the family, and what became public was a small part of that.",
+    "related": [
+      {
+        "slug": "hortto-kaalo",
+        "label": "Hortto Kaalo"
+      }
+    ],
+    "sections": [
+      {
+        "id": "arrival",
+        "kicker": "01",
+        "title": "Arrival",
+        "paragraphs": [
+          "The Roma reached the Nordic countries in the sixteenth century, when Finland was part of Sweden. The first official note of Roma in Finland is in the account books of Kastelholm Castle on the Åland Islands, dated 1559. It records that they were deported to mainland Sweden over the ice, and that most of them were deprived of their workhorses to slow the march. About twenty years later Roma were found settled on the Finnish mainland (Hedman and Åkerlund, Council of Europe factsheet).",
+          "Researchers do not agree on the route. Some held that the Finnish Roma came from the east through Russia. Arthur Thesleff argued for a western route through Denmark and Scotland to Sweden, and on to Finland. Armas Viita proposed both, and the factsheet says current language research supports that. This archive does not choose between them. Until the 1960s the Kaale were itinerant."
+        ]
+      },
+      {
+        "id": "songs",
+        "kicker": "02",
+        "title": "What the songs are for",
+        "paragraphs": [
+          "The Finnish heritage register describes Kaale song as an oral and living tradition whose centre is the Romani home and family. Singing could earn money, but it was first of all a way to keep an identity and a tool for getting through life. New songs and singing styles are still learnt by ear within the family.",
+          "The songs speak of markets and horse trading, of loved ones, of advice and instruction, and of the strength of one’s own family. Hilja Grönfors lists love, travelling, imprisonment and longing, and two named kinds: market songs (markkinalaulut) and songs of the might of a large family (mahtilaulut). Songs in Romani are protected communication within the community. Songs in Finnish may also carry euphemisms that only Romani listeners can read, so that an outsider often cannot tell what a verse means.",
+          "The register also notes that the rhymed Finnish songs the Kaale took on, among them the sleigh songs (rekilaulut) sung on long winter journeys, were kept in the Romani community much longer than in the majority population, and were sung in a distinctive way."
+        ]
+      },
+      {
+        "id": "collecting",
+        "kicker": "03",
+        "title": "Collecting the songs",
+        "paragraphs": [
+          "As the Kaale travelled less, many songs and their words began to fade, and the melodies began to change. Hilja Grönfors saw this at a Romani language teacher course in 1996. The twelve students were all musical, but none could sing even one song from beginning to end. She decided not to keep the songs she knew to herself.",
+          "After the course she drove across Finland in her own car and met older men and women from many Romani families. She played guitar in their homes and at gatherings, and drew the songs out of them. She wrote the words down by hand and kept the melodies in her memory, because she did not read musical notation. The result is recordings of about 130 songs, some of them notated at the Sibelius Academy and published in two songbooks (Uniarts Helsinki). In 2005 she was named Master Folk Singer at the Kaustinen Folk Music Festival."
+        ]
+      },
+      {
+        "id": "public",
+        "kicker": "04",
+        "title": "The public stage",
+        "paragraphs": [
+          "According to the researcher Risto Blomster, the Kaale became visible as musicians in Finland only around the turn of the twentieth century. After the Second World War the old travelling life largely ended, and music became a possible career for more Kaale (FMQ, 2016).",
+          "Tango and iskelmä (Finnish schlager) became the main public route, and they were male-dominated. The tango singer Olavi Virta was influenced by the Romani singing style, and Romani singers followed him. Some of the first chose to Finnishise their names: Allan Isberg became Markus Allan and Taisto Lundberg became Taisto Tammi. Anneli Sari is the notable exception among women. Kai Åberg sees tango as a folk-style continuation of Romani song, because tango lyrics often deal with loss, loneliness and longing, and their restrained words suit Romani singers.",
+          "In the 1960s Romani music also became more visible through bands such as Hortto Kaalo, which spoke for better social conditions. Their protest song Miksi ovet ei aukene meille? means “Why are the doors not opening for us?”. Åberg says that bands like this consciously strengthened their Romani identity by borrowing from Romani music in other countries. Christian music is another strong genre in the community (FMQ, 2016)."
+        ]
+      }
+    ]
+  },
+];
 
 export type ChapterInsert = {
   afterId: string;
@@ -1275,6 +1329,39 @@ export const NEW_SOURCES: {
   {
     group: "transmission-new",
     items: [
+      {
+        "id": "coe-kaale-finland",
+        "kind": "web",
+        "title": "Kaale in Finland (Factsheets on Romani culture 3.8)",
+        "credit": "Henry Hedman and Tuula Åkerlund, Council of Europe",
+        "url": "https://rm.coe.int/factsheets-on-romani-culture-3-8-kaale-in-finland/1680aac39c",
+        "used": "Kaale history chapter: 16th-century arrival; Kastelholm 1559 deportation record; mainland settlement about twenty years later; competing hypotheses on the route (east via Russia, west via Denmark and Scotland, or both); itinerant until the 1960s."
+      },
+      {
+        "id": "fmq-finnish-romani-2016",
+        "kind": "article",
+        "title": "Music of the Finnish Romani: roaming and singing",
+        "credit": "Finnish Music Quarterly",
+        "year": "2016",
+        "url": "https://www.fmq.fi/articles/music-of-the-finnish-romani-roaming-and-singing",
+        "used": "Kaale history chapter: Blomster on visibility from c. 1900; post-war change; Olavi Virta; Markus Allan and Taisto Tammi name changes; Anneli Sari; Åberg on tango; Hortto Kaalo protest song; Christian music. FMQ calls the protest title the first album, Wikipedia a debut single, so the page says only that it is a protest song."
+      },
+      {
+        "id": "heritage-finnish-roma-singing",
+        "kind": "web",
+        "title": "Singing tradition of Finnish Roma people",
+        "credit": "Elävän perinnön wikiluettelo (Finnish Heritage Agency, living heritage wiki)",
+        "url": "https://wiki.aineetonkulttuuriperinto.fi/wiki/Singing_tradition_of_Finnish_Roma_people",
+        "used": "Kaale history chapter: oral, family-centred tradition; themes of the songs; Romani-language songs as protected communication; euphemisms; rekilaulu kept longer in the Romani population."
+      },
+      {
+        "id": "uniarts-gronfors",
+        "kind": "web",
+        "title": "Honorary doctor Hilja Grönfors: A child who sang out her happiness",
+        "credit": "Uniarts Helsinki",
+        "url": "https://www.uniarts.fi/en/articles/interviews/a-child-who-sang-out-her-happiness/",
+        "used": "Kaale history chapter: 1996 course; collecting by car from the 1990s; handwritten words, melodies from memory; about 130 songs recorded, two songbooks; market and might songs. The Kaustinen festival page says she collected hundreds of songs; the page uses the Uniarts figure."
+      },
       {
         id: "topic-songs-open-road-1975",
         kind: "record",
