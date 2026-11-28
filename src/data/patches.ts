@@ -137,6 +137,15 @@ export const TRADITION_PATCHES: Record<
     extraAbout?: string[];
   }
 > = {
+  "romanichal-traveller": {
+    extraAbout: [
+      "Collectors heard this singing early. In 1907 Cecil Sharp heard the Romani Gypsy singer Betsy Holland in Devon. He wrote: “Talk of folk-singing! It was the finest and most characteristic bit of singing I had ever heard.” (Quoted in Marsh, Wettermark and Hore, The Conversation, 2024.)",
+      "Phoebe Smith was born in Faversham, Kent, in 1913, a daughter of the Scamp family, and grew up picking fruit in Kent. She learned many of her songs from her elder sisters and from her uncle Oliver Scamp, a horse dealer. She later settled near Woodbridge, Suffolk. Peter Kennedy recorded her at home in Melton in July 1956. Shirley Collins first heard “A Blacksmith Courted Me” in Phoebe Smith’s singing and recorded her own version in 1963 (Mike Yates for the East Anglian Traditional Music Trust; Mainly Norfolk).",
+      "Mary Ann Haynes, the daughter of a horse dealer, travelled to fairs with her father as a girl and later settled in Brighton, where she sold flowers. Mike Yates recorded her from 1972. In his 1985 notes he wrote that she gave him close to a hundred songs, and that she died in 1977. Her songs include “All Through Mi Rakli”, a short song in Anglo-Romani that Yates describes as one English Gypsies kept to themselves (Topic 12T253 and 12TS395 notes).",
+      "Martin Carthy learned “Georgie” from a 1974 field recording of Levi Smith, whose family was the source of many songs now sung on the folk scene (The Conversation, 2024). Jasper, Levi, Phoebe and Wiggy Smith and Mary Ann Haynes appear together on Songs of the Open Road (Topic, 1975), recorded by Mike Yates.",
+      "In Scotland, the folklorist Hamish Henderson said in the 1950s that collecting songs from Travellers such as Belle and Sheila Stewart was like holding a can under Niagara Falls to catch the water. In London in the late 1970s, Jim Carroll and Pat Mackenzie recorded the Irish Traveller Mary Delaney, who had a very large store of songs and ballads. The Irish Traveller singer Thomas McCarthy sings that repertoire on public stages today (The Conversation, 2024).",
+    ],
+  },
   "german-sinti-song": {
     extraAbout: [
       "Musik Deutscher Zigeuner LPs, Da Camera Song: Schnuckenack Reinhardt Quintett volume 1, February 1969; volume 4, April 1972. Siv B. Lie: the term Gypsy jazz came into usage in the 1970s after that Sinti revival.",
@@ -1173,6 +1182,45 @@ export const NEW_SOURCES: {
     used?: string;
   }[];
 }[] = [
+  {
+    group: "transmission-new",
+    items: [
+      {
+        id: "topic-songs-open-road-1975",
+        kind: "record",
+        title: "Songs of the Open Road: Gypsies, Travellers & Country Singers (Topic 12T253), sleeve notes",
+        credit: "Mike Yates (recordings and notes)",
+        year: "1975",
+        url: "https://www.topicrecords.co.uk/wp-content/uploads/TSDL253.pdf",
+        used: "Romanichal and Traveller song: track list with Jasper, Levi, Phoebe and Wiggy Smith and Mary Ann Haynes; “All Through Mi Rakli” as an Anglo-Romani song kept among English Gypsies. Haynes’s birth year differs between Yates’s 1975 and 1985 notes, so this archive gives none.",
+      },
+      {
+        id: "topic-travellers-1985",
+        kind: "record",
+        title: "Travellers: Songs, Stories and Tunes from English Gypsies (Topic 12TS395), sleeve notes",
+        credit: "Mike Yates (recordings and notes)",
+        year: "1985",
+        url: "https://www.topicrecords.co.uk/wp-content/uploads/TSDL395.pdf",
+        used: "Romanichal and Traveller song: Mary Ann Haynes, horse dealer’s daughter, flower seller in Brighton, close to a hundred songs to Yates, died 1977.",
+      },
+      {
+        id: "eatmt-phoebe-smith",
+        kind: "article",
+        title: "Phoebe Smith",
+        credit: "Mike Yates, East Anglian Traditional Music Trust",
+        url: "https://www.eatmt.org.uk/phoebe-smith/",
+        used: "Romanichal and Traveller song: born Faversham 1913, Scamp family, fruit picking in Kent, songs from elder sisters and uncle Oliver Scamp, settled near Woodbridge.",
+      },
+      {
+        id: "mainlynorfolk-blacksmith",
+        kind: "article",
+        title: "The Blacksmith / A Blacksmith Courted Me (Roud 816)",
+        credit: "Mainly Norfolk",
+        url: "https://www.mainlynorfolk.info/shirley.collins/songs/theblacksmith.html",
+        used: "Romanichal and Traveller song: Peter Kennedy recorded Phoebe Smith in Melton, July 1956 (sources differ on 8 or 9 July); Shirley Collins’s 1963 recording learned from her.",
+      },
+    ],
+  },
   {
     group: "hungary",
     items: [
