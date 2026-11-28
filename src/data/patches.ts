@@ -487,6 +487,14 @@ export const TRADITION_PATCHES: Record<
 };
 
 export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
+  "nikolic-lakatos": {
+    "history": [
+      "Ruža Nikolić-Lakatos (1945–2022), Austrian Lovara singer. Hemetek; ICH Austria 2011.",
+      "The Lovara take their name from an old trade: Lovara means horse-traders. According to the Austrian UNESCO Commission they came to what is now Austria about 150 years ago from Slovakia and Hungary, and settled around Vienna and in Burgenland. Under National Socialism most of them were murdered, and the oldest generation, which carried the language and the songs, was hit hardest. After the war many families hid that they were Roma, and in many Romani was no longer passed on as the mother tongue.",
+      "Lovara songs fall into two main kinds, the slow lyrical song and the dance song, and new ones are still made. The commission names Mongo Stojka, Ceija Stojka and Ruža Nikolić-Lakatos among the outstanding singers. In 2011 the songs of the Lovara were entered on Austria’s list of intangible cultural heritage, on her initiative.",
+      "The Music and Minorities Research Center in Vienna describes her as repeatedly an “ambassador of Romani culture”, whose career mirrors the Roma movement in Austria. She wrote the “Oberwart Song”, Phurde bajval phurde, five days after the bomb attack in Oberwart. Ursula Hemetek followed her work for more than thirty years, and the centre holds over 100 hours of recordings, the first from 25 October 1989. The Phonogrammarchiv of the Austrian Academy of Sciences holds others, some from as early as 1960. A digital exhibition, Ružake gila, built with her family in 2023–2025, presents selected songs with recordings, words and translations."
+    ]
+  },
   "monje": {
     "history": [
       "José Monje Cruz (1950–1992), of Gitano family from San Fernando. Camarón de la Isla remains the measure of flamenco singing in the late twentieth century.",
@@ -1597,6 +1605,22 @@ export const NEW_SOURCES: {
   {
     group: "east",
     items: [
+      {
+        "id": "unesco-at-lovara",
+        "kind": "web",
+        "title": "Songs of the Lovara (oral traditions in Burgenland and Vienna, inscribed 2011)",
+        "credit": "Austrian UNESCO Commission",
+        "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/songs-of-the-lovara",
+        "used": "Nikolić-Lakatos family page: meaning of Lovara; arrival about 150 years ago; persecution; song genres; named singers; 2011 inscription."
+      },
+      {
+        "id": "mmrc-ruzake-gila",
+        "kind": "web",
+        "title": "Ružake gila (Ruža’s songs): a digital exhibition on Ruža Nikolić-Lakatos",
+        "credit": "Ursula Hemetek and team, Music and Minorities Research Center, mdw Vienna",
+        "url": "https://www.mdw.ac.at/musicandminorities/projects/ruzake-gila/",
+        "used": "Nikolić-Lakatos family page: ambassador role; Oberwart Song; recordings (100+ hours, first 25 October 1989); Phonogrammarchiv holdings from 1960; 2011 inscription on her initiative; exhibition 2023-2025."
+      },
       {
         id: "piotrowska-tsyganshchina-2022",
         kind: "article",
