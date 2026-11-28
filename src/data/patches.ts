@@ -231,7 +231,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "01",
         "title": "A meeting at Lourdes",
         "paragraphs": [
-          "In 1966 Schnuckenack Reinhardt was noticed at a meeting of Gypsy families at the pilgrimage town of Lourdes by the music agent Siegfried Maeker, who was not Sinto. The guitarist Daweli Reinhardt later said that Maeker had heart and understanding for the music, spoke the family’s language, and that without him the musicians would still be playing the same dance music as before. Maeker proposed that Reinhardt put together an ensemble (SWR2, 2009; Wikipedia).",
+          "In 1966 Schnuckenack Reinhardt was noticed at a meeting of Gypsy families at the pilgrimage town of Lourdes by the music agent Siegfried Maeker, who was not Sinto. The guitarist Daweli Reinhardt later said that Maeker had heart and understanding for the music, spoke the family’s language, and that without him the musicians would still be playing the same dance music as before. Maeker proposed that Reinhardt put together an ensemble (SWR2, 2009).",
           "Reinhardt first formed a band of fourteen. Its first and only concert was on 4 May 1967 in the Gürzenich in Cologne. In his own account the fee for fourteen players was too high, so he formed a quintet instead (SWR2, 2009)."
         ]
       },
@@ -240,7 +240,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "02",
         "title": "The quintet",
         "paragraphs": [
-          "The quintet had a violin, guitars and a double bass, with two rhythm guitars and no drums. That line-up copied Django Reinhardt’s Quintette du Hot Club de France. Its first concert was in Heidelberg in November 1967, and in 1967 and 1968 it played at the International Waldeck Festivals (Wikipedia, English and German; Django Station).",
+          "The quintet had five players, all on string instruments, and no drums. Daweli Reinhardt later compared that line-up to Django Reinhardt’s Quintette du Hot Club de France, which had a violin, guitars and a double bass (SWR2, 2009). Its concerts in Heidelberg began in November 1967 (Django Station). In 1967 and 1968 it also played at the Waldeck festival (SWR2, 2009).",
           "The first album, Musik deutscher Zigeuner, was recorded on 23, 24 and 25 November 1968 at the Da Camera studio in Heidelberg and released in February 1969. A French review describes its programme as Django’s hits, standards and traditional pieces, some sung in Romani (Django Station).",
           "Reinhardt described the mixture himself: jazz as the direction, with swing valses, folklore, a touch of Hungarian Gypsy tune with csárdás, Romanian and French musette (SWR2, 2009; translated from German). The archive files the folkloric side here. The jazz side is on Gypsy Jazz Hub."
         ]
@@ -250,7 +250,6 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "03",
         "title": "After the first quintet",
         "paragraphs": [
-          "According to the label Da Camera Song, the first quintet broke up in May 1972. The guitarist Häns’che Weiss formed his own quintet with the violinist Titi Winterstein, and Reinhardt formed a new quintet, which was soon more closely tied to jazz (German Wikipedia, citing the label).",
           "On his hundredth birthday in 2021, Deutschlandfunk Kultur credited him with part of the reason why Sinti culture became known again in Germany."
         ]
       }
@@ -274,8 +273,8 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "01",
         "title": "The bands",
         "paragraphs": [
-          "In Slovakia, the Slovak Roma (servike Roma) and the Hungarian Roma (ungrike Roma) made instrumental music for non-Roma communities as a characteristic trade. They had an important part in the string and cimbalom bands of the territory, more strongly from the eighteenth century. Ethnomusicologists have studied these bands systematically since the 1950s (abstract of a lecture on Slovak Romani bands, Academia.edu).",
-          "The same abstract says that the bands changed with their audiences. From the 1960s, and much more from the 1990s, their repertoire, instruments, social roles and place in village life changed. Nuska’s study of Klenovec and Kokava compares how the musicians there teach and learn inside their own community with the Slovak system of music education, and describes how the two differ (Nuska, 2015)."
+          "In Slovakia, the Slovak Roma (servike Roma) and the Hungarian Roma (ungrike Roma) made instrumental music for non-Roma communities as a characteristic trade. They had an important part in the string and cimbalom bands of the territory, more strongly from the eighteenth century. Ethnomusicologists have studied these bands systematically since the 1950s (Jana Ambrózová, habilitation lecture, 2022).",
+          "Ambrózová says that the bands changed with their audiences. From the 1960s, and much more from the 1990s, their repertoire, instruments, social roles and place in village life changed. Nuska’s study of Klenovec and Kokava compares how the musicians there teach and learn inside their own community with the Slovak system of music education, and describes how the two differ (Petr Nuska, 2015)."
         ]
       },
       {
@@ -291,7 +290,7 @@ export const NEW_CHAPTERS: NewChapter[] = [
         "kicker": "03",
         "title": "Talent and teaching",
         "paragraphs": [
-          "Nuska’s article reports a debate in the Czech Republic. Veronika Ševčíková found in 2003 that the musical skills of Romani children were not higher than those of their non-Romani peers, and her research gave rise to a new model of music education for the Romani minority. Petra Gelbart (2010) criticised that work for reinforcing stereotypes, and concluded that belief in a natural Romani temperament is a myth held widely, including by teachers. Both authors point out that the musicality of the Roma is seen by the public as a positive stereotype, often explained by inherited talent (Nuska, 2015)."
+          "Nuska’s article reports a debate in the Czech Republic. Veronika Ševčíková found in 2003 that the musical skills of Romani children were not higher than those of their non-Romani peers, and her research gave rise to a new model of music education for the Romani minority. Petra Gelbart (2010) criticised that work for reinforcing stereotypes, and concluded that belief in a natural Romani temperament is a myth held widely, including by teachers. Both authors point out that the musicality of the Roma is seen by the public as a positive stereotype, often explained by inherited talent (Petr Nuska, 2015)."
         ]
       },
       {
@@ -438,7 +437,7 @@ export const TRADITION_PATCHES: Record<
     extraAbout: [
       "Elias Akselsen was born in Årnes, Norway, in 1947. Store norske leksikon calls him the foremost representative of the music of the romanifolk in Norway, a music that came fully into public view at the end of the 1990s. As a young man he went to Sweden, where he came to know the troubadours Cornelis Vreeswijk and Fred Åkerström (NRK, 2010).",
       "His repertoire mixes secular and religious songs of Scandinavian and American origin, always sung in Norwegian or Swedish. He sings at church services, at dance-band fairs and on the Norwegian folk-music stage (Nordic Council, Music Prize nominee 2019).",
-      "He received NRK’s folk music prize in 2001, has held a Norwegian state artist’s grant since 2010, and received Arts Council Norway’s honorary award for 2023. On receiving the award he said: “We have brought out songs that were forbidden to perform until 1992.” He also said that as a child he remembered his father being fined for singing at a market in Solør (Kulturdirektoratet, 2023; translated from Norwegian).",
+      "He received NRK’s folk music prize in 2001, has held a Norwegian state artist’s grant since 2010, and received Arts Council Norway’s honorary award for 2023. On receiving the award he said: “We have brought out songs that it was forbidden to perform until 1992.” He also recalled his father being fined for singing at a market in Solør when he was a child (Kulturdirektoratet, 2023; translated from Norwegian).",
     ],
   },
   kalbelia: {
@@ -1681,10 +1680,10 @@ export const NEW_SOURCES: {
         "id": "nuska-klenovec-kokava-2015",
         "kind": "article",
         "title": "Intergenerational Transmission of Romani Musical Knowledge and Skills in Klenovec and Kokava",
-        "credit": "Nuska (ethnographic research 2015), Ethnomusicology / Etnomuzikologie",
+        "credit": "Petr Nuska",
         "year": "2015",
         "url": "https://etnomuzikologie.eu/wp-content/uploads/2020/02/nuska.pdf",
-        "used": "Slovak and Czech chapter: family teaching compared with state music education; the Ševčíková and Gelbart debate on talent. Author’s first name and journal title to be confirmed before promotion."
+        "used": "Slovak and Czech chapter: family teaching compared with state music education; the Ševčíková and Gelbart debate on talent. Author confirmed from the PDF (Petr Nuska). A journal title is not printed on the copy used here, so none is given."
       },
       {
         "id": "beckerman-gelbart-uhrovska",
@@ -1705,10 +1704,11 @@ export const NEW_SOURCES: {
       {
         "id": "vyvoj-romskych-hudieb-abstract",
         "kind": "article",
-        "title": "Vývoj rómskych hudieb na Slovensku (Development of Romani Bands in Slovakia), lecture abstract",
-        "credit": "Academia.edu (author not shown in the search result)",
-        "url": "https://www.academia.edu/155550509/",
-        "used": "Slovak and Czech chapter: Slovak Roma and Hungarian Roma instrumental trade; string and cimbalom bands from the 18th century; research since the 1950s; changes since the 1960s and 1990s. Only the abstract was read; author to be confirmed before the page is promoted."
+        "title": "Vývoj rómskych hudieb na Slovensku (Development of Romani Bands in Slovakia), habilitation lecture abstract",
+        "credit": "Jana Ambrózová, Constantine the Philosopher University in Nitra",
+        "year": "2022",
+        "url": "https://www.academia.edu/155550509/V%C3%BDvoj_r%C3%B3mskych_hudieb_na_Slovensku_Kult%C3%BArno_spolo%C4%8Densk%C3%A9_faktory_ich_%C5%BE%C3%A1nrovej_a_hudobno_n%C3%A1strojovej_diverzifik%C3%A1cie_Development_of_Romani_Bands_in_Slovakia_Socio_Cultural_Factors_of_Their_Genre_and_Instrumental_Diversification_",
+        "used": "Slovak and Czech chapter: Slovak Roma and Hungarian Roma instrumental trade; string and cimbalom bands from the 18th century; research since the 1950s; changes since the 1960s and 1990s. Author and date confirmed from the Academia.edu record (Jana Ambrózová, habilitation lecture, 2022). Only the abstract was read."
       },
       {
         "id": "indianexpress-gulabo-2016",
@@ -2228,7 +2228,7 @@ export const NEW_SOURCES: {
         "credit": "Lutz Neitzert, SWR2",
         "year": "2009",
         "url": "https://dneitzer.home.ktk.de/SWR-Reinhardts.pdf",
-        "used": "German Sinti chapter: Lourdes meeting with Siegfried Maeker; the band of fourteen and its only concert at the Gürzenich on 4 May 1967; Reinhardt’s own description of his repertoire. In German; translated. His claim there to have coined the word Zigeunerjazz is not used, because Siv B. Lie dates the term to the 1970s."
+        "used": "German Sinti chapter: Lourdes meeting with Siegfried Maeker; the band of fourteen and its only concert at the Gürzenich on 4 May 1967; Reinhardt’s own description of his repertoire; Daweli Reinhardt’s comparison of the quintet’s string line-up, with no drums, to the Quintette du Hot Club de France; Waldeck festival, Pentecost 1967 and again in 1968. In German; translated. His claim there to have coined the word Zigeunerjazz is not used, because Siv B. Lie dates the term to the 1970s."
       },
       {
         "id": "djangostation-musik-deutscher-zigeuner",
@@ -2236,15 +2236,7 @@ export const NEW_SOURCES: {
         "title": "Schnuckenack Reinhardt Quintett: Musik Deutscher Zigeuner",
         "credit": "Django Station",
         "url": "https://www.djangostation.com/Musik-Deutscher-Zigeuner,179.html",
-        "used": "German Sinti chapter: first album recorded 23-25 November 1968 at Da Camera, Heidelberg; released February 1969; programme. In French; translated."
-      },
-      {
-        "id": "wikipedia-schnuckenack-de",
-        "kind": "web",
-        "title": "Schnuckenack Reinhardt",
-        "credit": "Wikipedia (German and English)",
-        "url": "https://de.wikipedia.org/wiki/Schnuckenack_Reinhardt",
-        "used": "German Sinti chapter: Django-style line-up, Waldeck festivals, and the May 1972 break-up, which German Wikipedia attributes to the label Da Camera Song. These details rest on Wikipedia alone and should be checked against the label before promotion. The death date differs (15 or 16 April 2006), so no day is used."
+        "used": "German Sinti chapter: concerts in Heidelberg began in November 1967; first album recorded 23-25 November 1968 at Da Camera, Heidelberg; released February 1969; programme. In French; translated."
       },
       {
         "id": "dlf-reinhardt-100",
