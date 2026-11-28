@@ -256,6 +256,54 @@ export const NEW_CHAPTERS: NewChapter[] = [
       }
     ]
   },
+  {
+    "slug": "slovak-czech-song",
+    "catalog": "17",
+    "traditionSlug": "slovak-czech-song",
+    "title": "Slovak and Czech Romani music: bands, a manuscript and new songs",
+    "lede": "Two kinds of music sit side by side in Slovakia and the Czech lands: the songs sung inside the community, and the instrumental bands that played for others. This chapter adds the history of the bands and what scholars say about learning and authorship.",
+    "related": [
+      {
+        "slug": "vlax-song",
+        "label": "Vlax song and Rom-pop"
+      }
+    ],
+    "sections": [
+      {
+        "id": "bands",
+        "kicker": "01",
+        "title": "The bands",
+        "paragraphs": [
+          "In Slovakia, the Slovak Roma (servike Roma) and the Hungarian Roma (ungrike Roma) made instrumental music for non-Roma communities as a characteristic trade. They had an important part in the string and cimbalom bands of the territory, more strongly from the eighteenth century. Ethnomusicologists have studied these bands systematically since the 1950s (abstract of a lecture on Slovak Romani bands, Academia.edu).",
+          "The same abstract says that the bands changed with their audiences. From the 1960s, and much more from the 1990s, their repertoire, instruments, social roles and place in village life changed. Nuska’s study of Klenovec and Kokava compares how the musicians there teach and learn inside their own community with the Slovak system of music education, and describes how the two differ (Nuska, 2015)."
+        ]
+      },
+      {
+        "id": "manuscript",
+        "kicker": "02",
+        "title": "The Uhrovska manuscript",
+        "paragraphs": [
+          "The Uhrovska manuscript dates from the 1730s and is named after a Slovak town. It holds dance pieces written down for the violin, useful to the leaders of bands (primáši) in Hungary, Slovakia and elsewhere. One short piece, number 230 in the catalogue, is marked “Czigany”, meaning Romani. It is unclear whether this is a piece called “The Romani Dance” or something written down after the compiler heard a Romani musician. Michael Beckerman and Petra Gelbart use the manuscript to show how hard it is to separate Romani authorship from outside ideas of “Gypsiness”, and how often the question is contested (RomArchive)."
+        ]
+      },
+      {
+        "id": "talent",
+        "kicker": "03",
+        "title": "Talent and teaching",
+        "paragraphs": [
+          "Nuska’s article reports a debate in the Czech Republic. Veronika Ševčíková found in 2003 that the musical skills of Romani children were not higher than those of their non-Romani peers, and her research gave rise to a new model of music education for the Romani minority. Petra Gelbart (2010) criticised that work for reinforcing stereotypes, and concluded that belief in a natural Romani temperament is a myth held widely, including by teachers. Both authors point out that the musicality of the Roma is seen by the public as a positive stereotype, often explained by inherited talent (Nuska, 2015)."
+        ]
+      },
+      {
+        "id": "newsongs",
+        "kicker": "04",
+        "title": "New songs",
+        "paragraphs": [
+          "Jana Belišová describes a layer of new songs (neve giľa) in Slovakia that musicians call rom-pop. It took musical elements from pop music while the words stayed more traditional. Most of its bands are in eastern Slovakia, where it began. It spreads in the way folklore does. In segregated communities it is replacing the older layer of songs, and young people are the ones who take it up and pass it on (Belišová). The origin of rom-pop in Czechoslovakia is on the Vlax song and Rom-pop page."
+        ]
+      }
+    ]
+  },
 ];
 
 export type ChapterInsert = {
@@ -1494,6 +1542,39 @@ export const NEW_SOURCES: {
   {
     group: "transmission-new",
     items: [
+      {
+        "id": "nuska-klenovec-kokava-2015",
+        "kind": "article",
+        "title": "Intergenerational Transmission of Romani Musical Knowledge and Skills in Klenovec and Kokava",
+        "credit": "Nuska (ethnographic research 2015), Ethnomusicology / Etnomuzikologie",
+        "year": "2015",
+        "url": "https://etnomuzikologie.eu/wp-content/uploads/2020/02/nuska.pdf",
+        "used": "Slovak and Czech chapter: family teaching compared with state music education; the Ševčíková and Gelbart debate on talent. Author’s first name and journal title to be confirmed before promotion."
+      },
+      {
+        "id": "beckerman-gelbart-uhrovska",
+        "kind": "article",
+        "title": "Echoes of Roma in the Reception of the Uhrovska Manuscript",
+        "credit": "Michael Beckerman and Petra Gelbart, RomArchive",
+        "url": "https://www.romarchive.eu/en/music/classical-music/echoes-roma-reception-uhrovska-manuscript/",
+        "used": "Slovak and Czech chapter: manuscript from the 1730s; piece 230 marked Czigany; unclear meaning; contested Romani authorship."
+      },
+      {
+        "id": "belisova-rompop-superstar",
+        "kind": "article",
+        "title": "From Rom-pop to Superstar: Contemporary Forms of Presenting Roma Music in Slovakia",
+        "credit": "Jana Belišová",
+        "url": "https://www.academia.edu/42019018/From_Rom_pop_to_Superstar_Contemporary_Forms_of_Presenting_Roma_Music_in_Slovakia",
+        "used": "Slovak and Czech chapter: neve giľa and rom-pop; mostly eastern Slovakia; pop elements with traditional words; replacing older songs in segregated communities."
+      },
+      {
+        "id": "vyvoj-romskych-hudieb-abstract",
+        "kind": "article",
+        "title": "Vývoj rómskych hudieb na Slovensku (Development of Romani Bands in Slovakia), lecture abstract",
+        "credit": "Academia.edu (author not shown in the search result)",
+        "url": "https://www.academia.edu/155550509/",
+        "used": "Slovak and Czech chapter: Slovak Roma and Hungarian Roma instrumental trade; string and cimbalom bands from the 18th century; research since the 1950s; changes since the 1960s and 1990s. Only the abstract was read; author to be confirmed before the page is promoted."
+      },
       {
         "id": "indianexpress-gulabo-2016",
         "kind": "article",
