@@ -487,6 +487,13 @@ export const TRADITION_PATCHES: Record<
 };
 
 export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
+  "amaya": {
+    "history": [
+      "Carmen Amaya was born in Barcelona in 1913, Gitana. Her footwork and presence took flamenco dance around the world. The public image of baile gitano in the twentieth century is still, in part, hers.",
+      "She was born in the Somorrostro quarter of Barcelona and began to dance as a child in the city’s taverns, accompanied by her father, a guitarist. In the late 1920s she joined the company of Raquel Meller. She danced in Paris in 1929, and then toured Europe, South America, the United States and North Africa, and acted in films, among them María de la O (1936) and Los Tarantos (1963). She was self-taught. Visit Empordà describes a passionate, instinctive style, with emotion, tension and freedom of movement, a fast and exact zapateado, and sometimes trousers instead of the usual dress.",
+      "On 13 December 1942 she danced in the Main Hall of Carnegie Hall in New York. The programme billed “Carmen Amaya and her troupe of Gypsy Dancers and Musicians”, with the guitarist Sabicas and the dancer Antonio Triana. She came to live in Begur in Catalonia in 1961, and died there on 19 November 1963, the day after the town named her an adopted daughter (Visit Empordà; Carnegie Hall)."
+    ]
+  },
   "gronfors": {
     "history": [
       "Hilja Grönfors: singing men’s songs in front of older men can insult; she later performs both because secrecy now risks loss. Latšo Džinta.",
@@ -1537,6 +1544,23 @@ export const NEW_SOURCES: {
   {
     group: "flamenco",
     items: [
+      {
+        "id": "visitemporda-amaya",
+        "kind": "web",
+        "title": "Carmen Amaya (biographical note)",
+        "credit": "Visit Empordà, Consell Comarcal del Baix Empordà",
+        "url": "https://visitemporda.com/en/recomenacions/propostes/patrimoni-cultural/personatges/carmen-amaya/",
+        "used": "Amaya family page: Somorrostro; taverns with her father; Raquel Meller; Paris 1929; tours and films; self-taught style; Begur from 1961; death 19 November 1963."
+      },
+      {
+        "id": "carnegiehall-amaya-1942",
+        "kind": "record",
+        "title": "Carmen Amaya with Antonio Triana, Main Hall, 13 December 1942",
+        "credit": "Carnegie Hall Linked Open Data",
+        "year": "1942",
+        "url": "https://data.carnegiehall.org/events/30535/about",
+        "used": "Amaya family page: Carnegie Hall billing, date, Sabicas and Antonio Triana."
+      },
     ],
   },
   {
