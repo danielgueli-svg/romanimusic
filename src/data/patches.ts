@@ -153,6 +153,14 @@ export const TRADITION_PATCHES: Record<
       "He received NRK’s folk music prize in 2001, has held a Norwegian state artist’s grant since 2010, and received Arts Council Norway’s honorary award for 2023. At that award he said that some of the songs he had brought back could not be performed until 1992, and that he remembered his father being fined for singing at a market in Solør (Kulturdirektoratet, 2023).",
     ],
   },
+  kalbelia: {
+    extraAbout: [
+      "UNESCO inscribed “Kalbelia folk songs and dances of Rajasthan” on the Representative List of the Intangible Cultural Heritage of Humanity in 2010 (decision 5.COM 6.16, nomination file 00340, submitted by India).",
+      "The nomination file describes the music this way. Women dance in black flowing skirts and imitate the movement of a snake. Men play the khanjari, a percussion instrument of wood and hide, and the poongi, a wind instrument made from a gourd and once played to catch snakes. The file also names the one-sided frame drum (chang or daph), the Loor dance performed at Holi, and the Matku dance.",
+      "According to the same file, the songs carry mythological stories, singers often improvise lyrics in performance, and the tradition is passed on orally, with no texts or training manuals. The community traces its origin to Guru Kanni Pavji of the Nath sect. After wildlife law ended snake handling as a trade, many Kalbelia took other work. The file places them today mainly in the districts of Jodhpur, Jaisalmer, Jalore and Barmer, and in Jaipur and Pushkar.",
+      "The UNESCO text is the nomination that India submitted. Joncheere’s research, filed above, dates the public women’s dance to the early 1980s. Read the two side by side.",
+    ],
+  },
   "german-sinti-song": {
     extraAbout: [
       "Musik Deutscher Zigeuner LPs, Da Camera Song: Schnuckenack Reinhardt Quintett volume 1, February 1969; volume 4, April 1972. Siv B. Lie: the term Gypsy jazz came into usage in the 1970s after that Sinti revival.",
@@ -1260,6 +1268,15 @@ export const NEW_SOURCES: {
         year: "2010",
         url: "https://www.nrk.no/kultur/elias-akselsen-fryktet-presten-mest-1.7072034",
         used: "Reisende: went to Sweden at 17; met Cornelis Vreeswijk and Fred Åkerström there.",
+      },
+      {
+        id: "unesco-kalbelia-decision-2010",
+        kind: "web",
+        title: "Decision 5.COM 6.16 and nomination file 00340: Kalbelia folk songs and dances of Rajasthan",
+        credit: "UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage",
+        year: "2010",
+        url: "https://ich.unesco.org/en/decisions/5.COM/6.16",
+        used: "Kalbelia: inscription 2010; instruments khanjari, poongi, chang / daph; Loor (Holi) and Matku dances; oral transmission with no texts or manuals; origin story of Guru Kanni Pavji; districts Jodhpur, Jaisalmer, Jalore, Barmer, and Jaipur and Pushkar. Filed as the nomination’s own account.",
       },
     ],
   },
