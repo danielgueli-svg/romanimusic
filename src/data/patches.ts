@@ -24,6 +24,21 @@ export type ChapterSectionPatch = {
   extraParagraphs?: string[];
 };
 
+export type NewChapter = {
+  slug: string;
+  catalog?: string;
+  title: string;
+  lede: string;
+  traditionSlug?: string;
+  related?: { slug: string; label: string }[];
+  sections: { id: string; kicker?: string; title: string; paragraphs: string[] }[];
+};
+
+// Chapters that did not exist in the generated data. Each one is shown under
+// "History" on its style page and at /history/<slug>. They are not listed on
+// the history index (HISTORY_INDEX_SLUGS in catalog.ts is unchanged).
+export const NEW_CHAPTERS: NewChapter[] = [];
+
 export type ChapterInsert = {
   afterId: string;
   section: {

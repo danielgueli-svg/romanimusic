@@ -16,6 +16,7 @@ import {
   FAMILY_PATCHES,
   LINEAGE_PATCHES,
   NEW_ARTISTS,
+  NEW_CHAPTERS,
   NEW_HOUSES,
   NEW_LATER,
   NEW_SOURCES,
@@ -168,7 +169,10 @@ export const REGIONS = REGIONS_RAW as unknown as {
   kicker?: string;
   chapterSlug?: string;
 }[];
-export const CHAPTERS = (CHAPTERS_RAW as unknown as Chapter[]).map((ch) => {
+export const CHAPTERS = [
+  ...(CHAPTERS_RAW as unknown as Chapter[]),
+  ...NEW_CHAPTERS.filter((n) => !(CHAPTERS_RAW as unknown as Chapter[]).some((c) => c.slug === n.slug)),
+].map((ch) => {
   const patch = CHAPTER_PATCHES[ch.slug];
   if (!patch) return ch;
   let sections = ch.sections.map((s) => {
