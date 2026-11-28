@@ -487,6 +487,13 @@ export const TRADITION_PATCHES: Record<
 };
 
 export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
+  "monje": {
+    "history": [
+      "José Monje Cruz (1950–1992), of Gitano family from San Fernando. Camarón de la Isla remains the measure of flamenco singing in the late twentieth century.",
+      "The Biblioteca Nacional de España writes his surname Monge. It says that Manolo Caracol recognised his talent in 1962 and encouraged him to enter the cante contest at the Festival de Montilla, which he won, and that he reached Madrid at sixteen, where he met Paco de Lucía. His first record with Paco de Lucía was Al verte las flores lloran, in 1968, and they went on to make further LPs together.",
+      "In 1979 he made La leyenda del tiempo, his first record without Paco de Lucía and his first with the guitarist Tomatito. It used instruments new to flamenco, among them bass, drums, keyboards and electric guitar. It sold only about six thousand copies at first, yet the library calls it a turning point that opened the way for young flamenco musicians. Answering critics, he is quoted as saying: “Flamenco is made, but on what is made you can keep creating without cheating, without falsifying.” He died in Badalona on 2 July 1992, and about fifty thousand people came to his funeral in San Fernando (Biblioteca Nacional de España, translated from Spanish)."
+    ]
+  },
   "pavon": {
     "history": [
       "Pastora Pavón (1890–1969), La Niña de los Peines, Seville. A Gitana cantaora who set a standard for cante that later generations still study.",
@@ -1551,6 +1558,15 @@ export const NEW_SOURCES: {
   {
     group: "flamenco",
     items: [
+      {
+        "id": "bne-camaron-2017",
+        "kind": "web",
+        "title": "25 años sin Camarón de la Isla",
+        "credit": "Laura Alonso Arce, Biblioteca Nacional de España",
+        "year": "2017",
+        "url": "https://www.bne.es/es/blog/blog-bne/25-anos-sin-camaron-de-la-isla",
+        "used": "Monje Cruz family page: Montilla contest 1962; Madrid; Al verte las flores lloran 1968; La leyenda del tiempo 1979 and its instruments and sales; the quotation; death 2 July 1992; funeral. The library gives his birth as 1952 and writes Monge. The archive page keeps 1950 and Monje, and both should be checked against a second source."
+      },
       {
         "id": "junta-nina-peines-bic",
         "kind": "web",
