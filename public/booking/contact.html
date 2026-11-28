@@ -5,10 +5,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact — Romani Music Booking</title>
-  <meta name="description" content="Book the Brady Winterstein Trio, the Marcia Bamberg Swing Quartet, or the Daniel Gueli Swing Orchestra.">
+  <meta name="description" content="Book the Brady Winterstein Trio, the Django Rosenberg Trio, the Marcia Bamberg Swing Quartet, or the Daniel Gueli Swing Orchestra.">
   <meta name="theme-color" content="#000000">
   <meta property="og:title" content="Contact — Romani Music Booking">
-  <meta property="og:description" content="One email address for the Romani Music roster. No form and no account.">
+  <meta property="og:description" content="One email address for the Romani Music roster, or use the booking request form. No account needed.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +20,7 @@
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
   <header class="site-header">
     <div class="header-bar">
-      <a class="brand" href="https://romanimusic.com/booking/">
+      <a class="brand" href="/booking/">
         <img class="brand-mark" src="assets/logo-rm-white.svg" width="288" height="288" alt="">
         <span class="brand-text">
           <span class="brand-title"><span class="brand-kicker" data-i18n="brand.kicker">Romani Music</span> <span class="brand-name" data-i18n="brand.name">Booking</span></span>
@@ -34,7 +34,7 @@
       <img class="mobile-logo" src="assets/logo-rm-white.svg" width="288" height="288" alt="">
       <nav id="site-nav" class="site-nav" data-i18n-aria="nav.primary" aria-label="Primary">
         <ul>
-          <li><a href="https://romanimusic.com/booking/#roster" data-i18n="nav.roster">Artists</a></li>
+          <li><a href="/booking/#roster" data-i18n="nav.roster">Artists</a></li>
           <li><a href="about.html" data-i18n="nav.about">About the Agency</a></li>
           <li><a href="booking.html" data-i18n="nav.booking">Booking</a></li>
           <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
@@ -63,6 +63,34 @@
     </div>
   </header>
   <main id="main">
+    <header class="page-hero">
+      <p class="kicker" data-i18n="contact.eyebrow">Contact</p>
+      <h1 data-i18n="contact.title">Write the desk.</h1>
+      <p class="lede" data-i18n="contact.lede">The button opens an email to info@romanimusic.com with a subject already filled in. The list is what helps us answer.</p>
+    </header>
+    <section class="contact-grid">
+      <div>
+        <h2 class="sr-only" data-i18n="contact.checkTitle">Useful details</h2>
+        <ol class="check-list">
+          <li data-i18n="contact.check.act">The act you want</li>
+          <li data-i18n="contact.check.dates">A date or a range</li>
+          <li data-i18n="contact.check.place">City and venue, if you have them</li>
+          <li data-i18n="contact.check.event">Event type: concert, festival, private, or other</li>
+          <li data-i18n="contact.check.setup">Audience size or how the place is set, if you know</li>
+        </ol>
+      </div>
+      <div class="contact-panel">
+        <h2 data-i18n="cta.title">Ready to ask about a date?</h2>
+        <p data-i18n="cta.body">One address for every act. Tell us who, where, and when.</p>
+        <p><a class="giant-mail" href="mailto:info@romanimusic.com?subject=Booking%20enquiry%20-%20Romani%20Music" data-i18n="contact.button">Open an email</a></p>
+        <p class="email-fallback">
+          <span data-i18n="contact.fallback">If your mail app does not open, write this address directly.</span>
+          <a href="mailto:info@romanimusic.com">info@romanimusic.com</a>
+        </p>
+        <p><a class="text-link" href="booking.html" data-i18n="form.title">Send a booking request.</a></p>
+        <p><a class="text-link" href="/booking/#roster" data-i18n="contact.back">Return to the roster</a></p>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="footer-inner">
@@ -71,7 +99,7 @@
         <p class="footer-name" data-i18n="footer.name">Romani Music International Booking Agency</p>
       </div>
       <nav class="footer-nav" data-i18n-aria="footer.nav" aria-label="Footer">
-        <a href="https://romanimusic.com/booking/#roster" data-i18n="nav.roster">Artists</a>
+        <a href="/booking/#roster" data-i18n="nav.roster">Artists</a>
         <a href="about.html" data-i18n="nav.about">About the Agency</a>
         <a href="booking.html" data-i18n="nav.booking">Booking</a>
         <a href="contact.html" data-i18n="nav.contact">Contact</a>

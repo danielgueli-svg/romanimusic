@@ -1454,3 +1454,18 @@ body.home .footer-name {
 body.home .footer-nav a {
   font-size: 0.82rem;
 }
+
+/* night-booking 2026-11-28: layout fixes */
+/* Booking form: the fixed header covered the eyebrow and top of the title. */
+.booking-panel { padding-top: calc(var(--header-h) + 2.5rem); }
+/* Artist detail pages: room above the enquire / back buttons. */
+.slab-actions { margin-top: 1.2rem; }
+/* About and contact: keep the cream body from collapsing under a short page. */
+body.page main { min-height: 60vh; }
+.cta-row .text-link, .contact-panel .text-link { font-weight: 600; }
+/* About: the two text blocks are single-column (no photo column). */
+.split .slab { grid-template-columns: 1fr; }
+.split .slab .desc { max-width: 42ch; }
+.split .slab h2 { max-width: none; }
+/* Contact: gold on cream was hard to read. */
+.contact-panel .giant-mail { color: var(--ink); text-decoration-color: var(--rust); }
