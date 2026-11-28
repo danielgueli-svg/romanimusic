@@ -213,6 +213,49 @@ export const NEW_CHAPTERS: NewChapter[] = [
       }
     ]
   },
+  {
+    "slug": "german-sinti-song",
+    "catalog": "16",
+    "traditionSlug": "german-sinti-song",
+    "title": "Schnuckenack Reinhardt and Musik deutscher Zigeuner",
+    "lede": "How a Sinti violinist from Weinsheim came to put the family dance music of German Sinti on the concert stage in the late 1960s. The jazz circuit that grew from it is kept on Gypsy Jazz Hub.",
+    "related": [
+      {
+        "slug": "gypsy-jazz",
+        "label": "Gypsy jazz: the living circuit is on the Hub"
+      }
+    ],
+    "sections": [
+      {
+        "id": "lourdes",
+        "kicker": "01",
+        "title": "A meeting at Lourdes",
+        "paragraphs": [
+          "In 1966 Schnuckenack Reinhardt was noticed at a meeting of Gypsy families at the pilgrimage town of Lourdes by the music agent Siegfried Maeker, who was not Sinto. The guitarist Daweli Reinhardt later said that Maeker had heart and understanding for the music, spoke the family’s language, and that without him the musicians would still be playing the same dance music as before. Maeker proposed that Reinhardt put together an ensemble (SWR2, 2009; Wikipedia).",
+          "Reinhardt first formed a band of fourteen. Its first and only concert was on 4 May 1967 in the Gürzenich in Cologne. In his own account the fee for fourteen players was too high, so he formed a quintet instead (SWR2, 2009)."
+        ]
+      },
+      {
+        "id": "quintet",
+        "kicker": "02",
+        "title": "The quintet",
+        "paragraphs": [
+          "The quintet had a violin, guitars and a double bass, with two rhythm guitars and no drums. That line-up copied Django Reinhardt’s Quintette du Hot Club de France. Its first concert was in Heidelberg in November 1967, and in 1967 and 1968 it played at the International Waldeck Festivals (Wikipedia, English and German; Django Station).",
+          "The first album, Musik deutscher Zigeuner, was recorded on 23, 24 and 25 November 1968 at the Da Camera studio in Heidelberg and released in February 1969. A French review describes its programme as Django’s hits, standards and traditional pieces, some sung in Romani (Django Station).",
+          "Reinhardt described the mixture himself: jazz as the direction, with swing valses, folklore, a touch of Hungarian Gypsy tune with csárdás, Romanian and French musette (SWR2, 2009; translated from German). The archive files the folkloric side here. The jazz side is on Gypsy Jazz Hub."
+        ]
+      },
+      {
+        "id": "after",
+        "kicker": "03",
+        "title": "After the first quintet",
+        "paragraphs": [
+          "According to the label Da Camera Song, the first quintet broke up in May 1972. The guitarist Häns’che Weiss formed his own quintet with the violinist Titi Winterstein, and Reinhardt formed a new quintet, which was soon more closely tied to jazz (German Wikipedia, citing the label).",
+          "On his hundredth birthday in 2021, Deutschlandfunk Kultur credited him with part of the reason why Sinti culture became known again in Germany."
+        ]
+      }
+    ]
+  },
 ];
 
 export type ChapterInsert = {
@@ -1962,6 +2005,40 @@ export const NEW_SOURCES: {
   {
     group: "gypsy-jazz",
     items: [
+      {
+        "id": "swr-die-reinhardts-2009",
+        "kind": "web",
+        "title": "Die Reinhardts (radio feature script)",
+        "credit": "Lutz Neitzert, SWR2",
+        "year": "2009",
+        "url": "https://dneitzer.home.ktk.de/SWR-Reinhardts.pdf",
+        "used": "German Sinti chapter: Lourdes meeting with Siegfried Maeker; the band of fourteen and its only concert at the Gürzenich on 4 May 1967; Reinhardt’s own description of his repertoire. In German; translated. His claim there to have coined the word Zigeunerjazz is not used, because Siv B. Lie dates the term to the 1970s."
+      },
+      {
+        "id": "djangostation-musik-deutscher-zigeuner",
+        "kind": "web",
+        "title": "Schnuckenack Reinhardt Quintett: Musik Deutscher Zigeuner",
+        "credit": "Django Station",
+        "url": "https://www.djangostation.com/Musik-Deutscher-Zigeuner,179.html",
+        "used": "German Sinti chapter: first album recorded 23-25 November 1968 at Da Camera, Heidelberg; released February 1969; programme. In French; translated."
+      },
+      {
+        "id": "wikipedia-schnuckenack-de",
+        "kind": "web",
+        "title": "Schnuckenack Reinhardt",
+        "credit": "Wikipedia (German and English)",
+        "url": "https://de.wikipedia.org/wiki/Schnuckenack_Reinhardt",
+        "used": "German Sinti chapter: Django-style line-up, Waldeck festivals, and the May 1972 break-up, which German Wikipedia attributes to the label Da Camera Song. These details rest on Wikipedia alone and should be checked against the label before promotion. The death date differs (15 or 16 April 2006), so no day is used."
+      },
+      {
+        "id": "dlf-reinhardt-100",
+        "kind": "web",
+        "title": "Zum 100. Geburtstag von Schnuckenack Reinhardt: Ein Wahrzeichen der Sinti-Kultur",
+        "credit": "Deutschlandfunk Kultur",
+        "year": "2021",
+        "url": "https://www.deutschlandfunkkultur.de/zum-100-geburtstag-von-schnuckenack-reinhardt-ein-100.html",
+        "used": "German Sinti chapter: credited with part of the reason Sinti culture became known again in Germany (only the introduction was read)."
+      },
       {
         id: "lie-romarchive-jazz",
         kind: "article",
