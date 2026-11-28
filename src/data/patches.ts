@@ -487,6 +487,13 @@ export const TRADITION_PATCHES: Record<
 };
 
 export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
+  "gronfors": {
+    "history": [
+      "Hilja Grönfors: singing men’s songs in front of older men can insult; she later performs both because secrecy now risks loss. Latšo Džinta.",
+      "In 1996, at a Romani language teacher course, she found that none of the twelve musical students could sing even one song from beginning to end, and she decided to stop keeping her songs to herself. She then drove across Finland in her own car and met older men and women from many Kaale families. She wrote the words down by hand and kept the melodies in memory, because she did not read notation. About 130 songs are now recorded, some of them notated at the Sibelius Academy in two songbooks (Uniarts Helsinki).",
+      "The Kaustinen Folk Music Festival names her as the person most associated with Finnish Roma music today. The history of the tradition she collected is on the Finnish Kaale page and in its history chapter."
+    ]
+  },
   limberger: {
     history: [
       "Tcha Limberger’s site: born into a Belgian family of Manouche musicians. Grandfather Piotto Limberger, violinist and bandleader. Father Vivi Limberger, singer and guitarist, recorded and toured with Fapy Lafertin and the band Waso. Tcha studied Magyar nóta in Budapest with primás Horvát Béla, a Sinti player of the Hungarian restaurant book. The two families stay distinct.",
@@ -1528,6 +1535,11 @@ export const NEW_SOURCES: {
   }[];
 }[] = [
   {
+    group: "flamenco",
+    items: [
+    ],
+  },
+  {
     group: "east",
     items: [
       {
@@ -1577,6 +1589,15 @@ export const NEW_SOURCES: {
   {
     group: "transmission-new",
     items: [
+      {
+        "id": "kaustinen-gronfors-2026",
+        "kind": "web",
+        "title": "Band of the Year 2026: Hilja Grönfors",
+        "credit": "Kaustinen Folk Music Festival",
+        "year": "2026",
+        "url": "https://kaustinen.net/en/band-of-the-year/",
+        "used": "Grönfors family page: named as the person associated with Finnish Roma music today; master folk singer; collected songs. The page says “hundreds of songs”; the archive uses the Uniarts figure of about 130 recorded."
+      },
       {
         "id": "nuska-klenovec-kokava-2015",
         "kind": "article",
