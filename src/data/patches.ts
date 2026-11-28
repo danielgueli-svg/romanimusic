@@ -610,7 +610,7 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
       "The Kolpakov family teaches the semistrunnaya — seven-string guitar, tabor song, choir memory. The trio is the public form of a domestic craft.",
       "Petra Gelbart (RomArchive): Moscow’s Romani theatre has been the hub of several musical dynasties, and the Kolpakovs are one of them. Alexander (Sasha) Kolpakov, born in 1943, was a seven-string guitarist, composer and singer. He passed the seven-string tradition on to his nephew Vadim.",
       "The family’s own site gives Alexander’s birth as 15 February 1943 in Buzuluk, in the Orenburg region, into a settled family of Servy, a Romani group found mainly in Ukraine and Russia. His mother sang well, and an uncle on her side, Konstantin Volshaninov, was a professional guitarist, singer and ensemble leader. He began the seven-string guitar at eleven and never had systematic formal training. At seventeen he played in one of the small Romani ensembles that were very popular across the Soviet Union in the 1960s and 1970s. Drafted in 1964, he was assigned to direct a military band.",
-      "After his service he joined the Romen Theatre in Moscow, but left in 1968 after a year. He then spent nearly a decade touring with Romani ensembles, among them those of his uncle Volshaninov and of Nikolay Zhemchuzhny. In 1977 he returned to Romen and soon became its musical director, a post he held for nearly thirty years. The site compares the role to that of the choir leaders of the pre-revolutionary choirs: guitar in hand, the director guided singers and instrumentalists as they performed. In 1990 he founded the Kolpakov Trio. The same site gives his death as 13 November 2025, in Moscow.",
+      "After his service he joined the Romen Theatre in Moscow, but left in 1968 after a year. He then spent nearly a decade touring with Romani ensembles, among them those of his uncle Volshaninov and of Nikolay Zhemchuzhny. In 1977 he returned to Romen and soon became its musical director, a post he held for nearly thirty years. The site compares the role to that of the choir leaders of the pre-revolutionary choirs: guitar in hand, the director guided singers and instrumentalists as they performed. In 1990 he founded the Kolpakov Trio. The same site gives his death as 13 November 2025, in Moscow. A notice on rroma.org, dated 14 November 2025, says he had died the day before.",
       "Vadim learned from his uncle and also attended the theatre’s Gilori (“Little Song”) school. In his words to RomArchive (translated from Romani), the school had classes in stage speech, acting, dance, singing and musical instruments. “We did not have many instrumental classes – all the boys wanted to play the guitar.” There was also a class in the Romani language, in which students spoke different dialects but understood one another. The Zingaresca ensemble’s own biography says Vadim joined the theatre at fifteen and worked there for eight years as lead guitarist, actor and dancer.",
       "RomArchive: the Kolpakovs travelled widely, together and separately, and appeared as soloists in Madonna’s Sticky & Sweet tour of 2008–2009. It says their advocacy led Madonna to make a statement on Romani rights in Romania. Alexander’s grandson, the guitarist Sasha Kolpakov Jr., became Vadim’s protégé. The three have played repertoire from centuries-old Romani pieces and Western art music to popular styles and their own compositions."
     ],
@@ -646,7 +646,7 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
       "Loyko was founded in 1990 by the violinist Sergei Erdenko, at first as a duo with Igor Staroseltsev (ORF; World Music Central). Sources differ on whether it began in Dublin or in London, so this page names no city. The name comes from a character in Maxim Gorky’s story “Makar Chudra”. Erdenko describes Loyko as a gifted violinist who played so soulfully that birds sat on his shoulders and sang along (Ruskeala Symphony festival).",
       "World Music Central: Erdenko came from a Romani musical family, trained on the violin and later studied acting at GITIS in Moscow. Before Loyko he formed a duo with his classmate Alexey Paperniy, exploring Romani and Jewish repertoire. He joined Moscow’s Romen Theatre, worked with the director Mark Rozovsky and played the musician Sashka in a production of Kuprin’s Gambrinus. He came to see the violin as a dramatic voice that can say more than a script.",
       "Ireland became an important base, and Celtic elements entered the repertoire (World Music Central). ORF gives the first album as Live in Concert, in 1993. After about ten years abroad Erdenko returned to Russia in 2000 and formed a new line-up with the guitarist Alexey Bezlepkin, the violinist Georgiy Osmolovsky and his niece Leonsia Erdenko. Later the group became a trio again: with the guitarist Mikhail Savichev and the violinist Vladimir Bessonov, and from 2011 with Artur Gorbenko in Bessonov’s place (ORF).",
-      "Erdenko treated the trio as a form of musical theatre, in which improvisation, virtuosity and the interplay of the players carry dramatic weight. Alongside Romani repertoire it drew on classical music, jazz and rock. ORF adds klezmer, Celtic and Irish music, flamenco and east European folklore. World Music Central reports that Erdenko died on 25 September 2026, aged 67, in a hospital in St Petersburg after a long illness."
+      "Erdenko treated the trio as a form of musical theatre, in which improvisation, virtuosity and the interplay of the players carry dramatic weight. Alongside Romani repertoire it drew on classical music, jazz and rock. ORF adds klezmer, Celtic and Irish music, flamenco and east European folklore. RIA Novosti (28 September 2026; translated from Russian) and World Music Central report that Erdenko died on 25 September 2026, aged 67, after a long illness."
     ],
     "members": [
       {
@@ -1819,6 +1819,24 @@ export const NEW_SOURCES: {
     group: "east",
     items: [
       {
+        "id": "ria-erdenko-2026-r3",
+        "kind": "web",
+        "title": "Причиной смерти создателя группы «Лойко» Эрденко стала длительная болезнь",
+        "credit": "RIA Novosti",
+        "year": "2026",
+        "url": "https://ria.ru/20260928/erdenko-2120688410.html",
+        "used": "Loyko family page: death on 25 September 2026, aged 67, after a long illness, reported by people around him. Translated from Russian. The agency’s claim of a 1991 Rolling Stones album is not used."
+      },
+      {
+        "id": "rroma-kolpakov-2025-r3",
+        "kind": "web",
+        "title": "Alexander “Sacha” Kolpakov",
+        "credit": "rroma.org",
+        "year": "2025",
+        "url": "https://rroma.org/alexander-sacha-kolpakov/",
+        "used": "Kolpakov family page: a notice dated 14 November 2025 saying he had died the day before, confirming the family’s date of 13 November 2025. Place of death is not given here."
+      },
+      {
         "id": "independent-bajramovic-r3",
         "kind": "web",
         "title": "Saban Bajramovic: ‘Gypsy king’ of Serbia (obituary)",
@@ -1917,7 +1935,7 @@ export const NEW_SOURCES: {
         "title": "Alexander Kolpakov",
         "credit": "vadimkolpakov.com (the family’s own site)",
         "url": "https://vadimkolpakov.com/alexander-kolpakov",
-        "used": "Kolpakov family page and Russia chapter: birth, family, career at the Romen Theatre, Kolpakov Trio 1990, death 13 November 2025, the guitar’s tuning."
+        "used": "Kolpakov family page and Russia chapter: birth, family, career at the Romen Theatre, Kolpakov Trio 1990, death 13 November 2025 (the family’s own attribution), the guitar’s tuning."
       },
       {
         "id": "zingaresca-artists-r3",
@@ -1951,7 +1969,7 @@ export const NEW_SOURCES: {
         "credit": "World Music Central",
         "year": "2026",
         "url": "https://worldmusiccentral.org/sergei-erdenko-romani-violinist-and-founder-of-loyko-dies-at-67/",
-        "used": "Loyko family page: Erdenko’s training and theatre work, founding 1990, Ireland, 2000 line-up, death 25 September 2026. A single source; to be confirmed against a second notice."
+        "used": "Loyko family page: Erdenko’s training and theatre work, founding 1990, Ireland, 2000 line-up; with RIA Novosti, the death on 25 September 2026, aged 67, after a long illness. The hospital in St Petersburg is only in this notice and is not used."
       },
       {
         "id": "ruskeala-loyko-r3",
