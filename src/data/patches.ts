@@ -135,6 +135,49 @@ export const NEW_CHAPTERS: NewChapter[] = [
       }
     ]
   },
+  {
+    "slug": "romanichal-traveller",
+    "catalog": "13",
+    "traditionSlug": "romanichal-traveller",
+    "title": "Romanichal and Traveller song: arrival, names and where to listen",
+    "lede": "The song rooms of English Romanichal and of Irish and Scottish Travellers sit on different histories. This chapter gives the first records of the Romani side and points to the recordings.",
+    "sections": [
+      {
+        "id": "records",
+        "kicker": "01",
+        "title": "The first records",
+        "paragraphs": [
+          "The first definite record of Romani people in Scotland is from 1505. The Treasurer’s accounts for King James IV record £7 “paid to the Egyptians by the King’s command”. Historians cannot say whether the payment was for entertainment or because the group was thought to be pilgrims carrying out penance (Our Migration Story; Gypsy Traveller history timeline, Shamus McPhee, 2017).",
+          "The first definite record in England is from 1513 or 1514, depending on the source. Early groups were called “Egyptians”, from the belief that they came from “little Egypt”. Research since the late eighteenth century has shown that Romani people came from north-western India. Groups were often welcomed at first, and were paid for playing music or telling fortunes (Our Migration Story)."
+        ]
+      },
+      {
+        "id": "law",
+        "kicker": "02",
+        "title": "The Egyptians Act, 1530",
+        "paragraphs": [
+          "The Egyptians Act of 1530 ordered people calling themselves Egyptians to leave the realm and barred others from entering. It was not repealed until 1840 (Our Migration Story, quoting the Act held by The National Archives). The Council of Europe summary of Romani history likewise records England, Scotland and Ireland in the sixteenth century, and notes that England tried to expel the Roma."
+        ]
+      },
+      {
+        "id": "names",
+        "kicker": "03",
+        "title": "Names that stay apart",
+        "paragraphs": [
+          "The Council of Europe lists Romanichals as a Romani subgroup in England, and lists Travellers as a separate group. This archive follows that line. English Romanichal are Romani. Irish Travellers and some Scottish Travellers are not. They share sites and a song economy, so the singers are best read one by one, with their own family and community named."
+        ]
+      },
+      {
+        "id": "listen",
+        "kicker": "04",
+        "title": "Where to listen",
+        "paragraphs": [
+          "Mike Yates recorded Mary Ann Haynes and other English Gypsy singers in the 1970s for the Topic album Songs of the Open Road (1975). Her “The Young Officer” was reissued in 1998 on The Voice of the People, volume 11, My Father’s the King of the Gypsies. Volume 22, I’m a Romany Rai (2012), is an anthology of songs by southern English Gypsy traditional singers (Mainly Norfolk).",
+          "The Vaughan Williams Memorial Library in London holds the collection described on the transmission page. Its project Gypsy and Traveller Voices in Music Archives commissioned a free resource by the Romani writer Dr Jo Clement, with QR codes linking to digitised recordings of Romani and Traveller singers (The Conversation, 2024)."
+        ]
+      }
+    ]
+  },
 ];
 
 export type ChapterInsert = {
@@ -1373,6 +1416,32 @@ export const NEW_SOURCES: {
   {
     group: "transmission-new",
     items: [
+      {
+        "id": "our-migration-story-1530",
+        "kind": "web",
+        "title": "Romani Gypsies in sixteenth-century Britain",
+        "credit": "Our Migration Story (Becky Taylor and others)",
+        "url": "https://www.ourmigrationstory.org.uk/oms/romani-gypsies-in-16th-century-britain",
+        "used": "Romanichal and Traveller chapter: 1505 Scotland, 1513 or 1514 England; the Egyptians Act 1530 and its repeal in 1840; early welcome and payment for music."
+      },
+      {
+        "id": "iriss-gt-timeline-2017",
+        "kind": "web",
+        "title": "Gypsy Traveller history in Scotland (timeline)",
+        "credit": "Shamus McPhee, IRISS",
+        "year": "2017",
+        "url": "https://www.iriss.org.uk/wp-content/uploads/2017/06/gt-timeline-A4-web.pdf",
+        "used": "Romanichal and Traveller chapter: 1505 payment of £7 to the Egyptians; entertainment or pilgrimage unclear. It dates the first English record 1514, Our Migration Story says 1513 or 1514, so the page says 1513 or 1514."
+      },
+      {
+        "id": "coe-roma-traveller-history",
+        "kind": "web",
+        "title": "The history of Roma and Traveller communities (historical briefing)",
+        "credit": "Council of Europe, CDADI",
+        "year": "2024",
+        "url": "https://rm.coe.int/cdadi-2024-12-tool-3-historical-briefings-roma-and-travellers-communit/1680b5e81b",
+        "used": "Romanichal and Traveller chapter: Romanichals as a Romani subgroup in England; Travellers listed separately; sixteenth-century records and expulsion attempts."
+      },
       {
         "id": "udir-romanifolket-tatere",
         "kind": "web",
