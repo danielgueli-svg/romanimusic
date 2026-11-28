@@ -91,6 +91,50 @@ export const NEW_CHAPTERS: NewChapter[] = [
       }
     ]
   },
+  {
+    "slug": "reisende",
+    "catalog": "15",
+    "traditionSlug": "reisende",
+    "title": "The reisende in Norway: songs and state policy",
+    "lede": "The song tradition of the Norwegian reisende was kept alive through a century in which the state worked to end the travelling life and the culture that went with it.",
+    "sections": [
+      {
+        "id": "names",
+        "kicker": "01",
+        "title": "Names",
+        "paragraphs": [
+          "The minority is called romanifolket/taterne in the official Norwegian texts. Members of the group disagree about whether “tater” or “romanifolk” should be used, so the Norwegian education authority uses both. Reisende and vandriar are other names the group uses. People who travelled and lived in boats are called kystreisende (coastal travellers). The education authority assumes that several thousand people of the group live in Norway today (Utdanningsdirektoratet)."
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "02",
+        "title": "Music in the travelling life",
+        "paragraphs": [
+          "The first records of the group in the Nordic countries date from the sixteenth century. The first arrivals were well received, and that changed with the Reformation in 1536, when the king issued the first expulsion orders. In summer families travelled by horse and cart and in winter by sleigh, sold goods and offered craft work from village to village, and in winter often slept in farmers’ barns and lofts.",
+          "The Norwegian education authority states that music and song were and are important to the group. Folk musicians (spellemenn) of travelling families were popular across the country and helped to shape and preserve Norwegian folk music (Utdanningsdirektoratet)."
+        ]
+      },
+      {
+        "id": "policy",
+        "kicker": "03",
+        "title": "State policy",
+        "paragraphs": [
+          "The child welfare law of 1896 made it possible for the authorities to take children from travelling families, and the vagrancy law of 1900 made the travelling life a crime. From 1897 the state left the work of making the group “Norwegian” to a private association, best known as Norsk misjon blant hjemløse. It ran children’s homes, schools and labour colonies with the stated purpose of wiping out Romani/tater culture. At least 1,500 children were taken from their parents.",
+          "More than a hundred families were sent to the Svanviken labour colony in Nordmøre. Under threat of losing their children, they were forbidden to speak Romani, wear traditional clothes or practise traditional crafts, and could not receive visits from relatives. The mission’s work at Svanviken lasted until 1989. The authorities also sterilised members of travelling families. The education authority gives at least 125 under the sterilisation law of 1934 up to 1977, and says others were sterilised without legal basis (Utdanningsdirektoratet)."
+        ]
+      },
+      {
+        "id": "apology",
+        "kicker": "04",
+        "title": "Apology and the present",
+        "paragraphs": [
+          "Norwegian authorities apologised officially in February 1998. A commission led by Knut Vollebæk reported in 2015 that state policy towards the Tater and Romani people had been, in his words, “totally misguided and detrimental”, and that the 1998 apology had been weak and had not reached the Norwegian or the Romani public. The government issued a new apology on 1 June 2015 (Norway’s News in English).",
+          "The Glomdalsmuseet in Elverum has a department called Latjo Drom for documentation and presentation of the culture, and Romanifolkets Landsforening, later renamed Taternes Landsforening, was founded in 1995 (Utdanningsdirektoratet). When Elias Akselsen, whose songs are on the style page above, received Arts Council Norway’s honorary award in 2023, he called it “a rehabilitation for the whole Romani people” (translated from Norwegian; Kulturdirektoratet)."
+        ]
+      }
+    ]
+  },
 ];
 
 export type ChapterInsert = {
@@ -1329,6 +1373,23 @@ export const NEW_SOURCES: {
   {
     group: "transmission-new",
     items: [
+      {
+        "id": "udir-romanifolket-tatere",
+        "kind": "web",
+        "title": "Romanifolk/tatere",
+        "credit": "Utdanningsdirektoratet (Norwegian Directorate for Education and Training)",
+        "url": "https://www.udir.no/laring-og-trivsel/nasjonale-minoriteter/romanifolktatere/",
+        "used": "Reisende history chapter: names; 16th-century arrival; 1536 expulsion orders; travelling economy; music and fiddlers; child welfare law 1896, vagrancy law 1900; Norsk misjon blant hjemløse from 1897; at least 1,500 children; Svanviken until 1989; sterilisation figures; apology February 1998; Latjo Drom; RFL 1995. In Norwegian; paraphrased."
+      },
+      {
+        "id": "nie-apology-2015",
+        "kind": "web",
+        "title": "State issues new apology to Romani",
+        "credit": "Nina Berglund, Norway’s News in English",
+        "year": "2015",
+        "url": "https://www.newsinenglish.no/2015/06/01/state-issues-new-apology-to-romani/",
+        "used": "Reisende history chapter: Vollebæk commission report and quote; 1998 apology called weak; new government apology 1 June 2015."
+      },
       {
         "id": "coe-kaale-finland",
         "kind": "web",
