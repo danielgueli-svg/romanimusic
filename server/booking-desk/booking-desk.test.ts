@@ -103,7 +103,7 @@ describe("booking desk", () => {
       const html = readFileSync(`public/booking/${name}`, "utf8");
       assert.equal(html.match(/href="\/booking\/login"/g)?.length, 1, name);
       assert.match(html, /class="footer-logo" href="\/booking\/login"/);
-      assert.match(html, /class="brand" href="https:\/\/romanimusic.com\/booking\/"/);
+      assert.match(html, /class="brand" href="\/booking\/"/);
       const nav = html.slice(html.indexOf('class="site-nav"'), html.indexOf("</nav>"));
       assert.equal(nav.includes("/booking/login"), false);
     }
