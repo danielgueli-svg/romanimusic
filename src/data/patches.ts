@@ -120,6 +120,12 @@ export const CHAPTER_PATCHES: Record<
   transmission: {
     sections: [
       {
+        id: "unheard",
+        extraParagraphs: [
+          "Even what was recorded can drop out of sight in the catalogue. In Britain, songs recorded from Romani Gypsy and Traveller singers and held in national and regional sound archives were usually filed as English, Scottish or Irish folk song, and the singers’ ethnicity was seldom marked. Those recordings still fed the second English folk revival of the 1960s and 1970s. The project Gypsy and Traveller Voices in Music Archives (Hazel Marsh, Esbjörn Wettermark, Tiffany Hore), working with a Romani and Traveller focus group, is making one such collection, at the Vaughan Williams Memorial Library in London, easier to find (The Conversation, 2024). The singers are on the Romanichal and Traveller song page.",
+        ],
+      },
+      {
         id: "job",
         extraParagraphs: [
           "Limberger (Jimmy Grant interview, https://youtu.be/CSGObB0WIqw): a professional Romani musician’s first job is the local repertoire — or no money. In Transylvania that meant Hungarian and Romanian books (and earlier Jewish, Swabian, Saxon, and other local asks). More books, more work. There was not one product called “Gypsy music”; there were the local paying books. File as testimony on transmission, not as a new style page.",
