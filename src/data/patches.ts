@@ -323,6 +323,96 @@ export const CHAPTER_PATCHES: Record<
     insertSections?: ChapterInsert[];
   }
 > = {
+  "alabanzas": {
+    "lede": "A Calé sacred genre that grew as Gitano families entered the Filadelfia Pentecostal church: in Spain from the 1960s, in Portugal from the 1970s.",
+    "insertSections": [
+      {
+        "afterId": "filadelfia",
+        "section": {
+          "id": "church-origins",
+          "kicker": "01b",
+          "title": "Where the church came from",
+          "paragraphs": [
+            "Ruy Llera Blanes (Social Anthropology, 2006) traces the Filadelfia movement to France in the 1950s, where Clément Le Cossec, a former Assemblies of God pastor, created a Pentecostal denomination aimed at Romani communities. It reached Spain in the 1960s. There the Filadelfia name, taken from one of the seven churches of the Book of Revelation, was adopted, and the church was then taken to Portugal. Blanes writes that the Portuguese movement among cigano communities developed from the 1970s and that the church was recognised there as a religious association in 1979.",
+            "The Musée protestant (APATZI) gives Le Cossec’s dates as 1921–2001. He first met Romani communities in 1947 in northern France, while he was a pastor in Lille. From 1950 he devoted himself to the work, trained the first Romani preachers, and the movement spread through France. The museum writes that it gradually became autonomous and distinguished itself from the settled Pentecostal congregations. It reports a first major gathering of more than a thousand people in Brest in November 1954, held despite opposition from the municipal authorities.",
+            "Blanes began fieldwork in Madrid in October 2004 and found a Filadelfia church in the centre of the city known as the “Artists’ Church”. It was called that because professional gitano flamenco musicians who had converted attended it."
+          ]
+        }
+      }
+    ]
+  },
+  "russia": {
+    "sections": [
+      {
+        "id": "seven",
+        "extraParagraphs": [
+          "The family’s own account of Alexander Kolpakov describes the traditional tuning as a G-major chord: D–G–B–d–g–b–d′. One of the first pieces he learned was Starushka (“An Old Woman”), a humorous piece kept in the Romani guitar tradition in a minor tuning, D–G–B♭–d–g–B♭–d′. He kept it in his concerts to the end of his career. Piotrowska lists the seven-string guitar, with tempo rubato and the alternation of declamatory and melancholic passages, among the features the choirs kept because they were deemed typical of Romani musical traditions.",
+          "Oleg Timofeyev, whose own site calls him a pioneer in the revival of the Russian seven-string guitar, wrote a Duke University dissertation titled The Golden Age of the Russian Guitar: Repertoire, Performance Practice, and Social Function of the Russian Seven-String Guitar, 1800–1850. On his own site he says that he and Vadim Kolpakov play rare publications of Mikhail Vysotsky (1791–1837), arrangements by Sergei Orekhov (1936–1998) and pieces by Alexander Kolpakov. The written repertoire of the early nineteenth century and the family tradition meet in one programme. The Kolpakov family has its own page on this archive."
+        ]
+      }
+    ],
+    "insertSections": [
+      {
+        "afterId": "choirs",
+        "section": {
+          "id": "after-1917",
+          "kicker": "01b",
+          "title": "After 1917: from fashion to label",
+          "paragraphs": [
+            "Anna G. Piotrowska (2022): after the revolution the choirs, tied to their aristocratic sponsors, met anti-bourgeois suspicion. The word tsyganshchina came to mean a “craze” marred by pseudo-Romani pretension. The singers lost their patrons and were accused of servility to the bourgeoisie, and their style was called decadent. Several found themselves without work.",
+            "In the 1920s some emigrated and sang in cabarets in cities such as Paris and Warsaw. Others stayed and sang in smaller groups, giving concerts in factory clubs for working-class audiences. Romances were still widely recorded and also heard in nightclubs. As one of the peoples of the USSR, Roma could benefit from policies to preserve cultures and languages, and some found state-supported work. The Ethnographic Theatre in Leningrad, established in 1928, took in about forty Romani performers in 1929. In Moscow the Indo-Romen studio became the Romen Theatre, which opened in 1931.",
+            "V. V. Shapoval (2023, abstract): the repertoire committee Glavrepertkom controlled what could be heard on the stage, on the radio and on records. It often demanded that Romani songs be submitted with a translation. Restaurant “gypsyism” of a low kind was banned, while the Romani choir stayed a profitable business. The control moved from aesthetic to ideological criteria. In 1939 the romance was officially rehabilitated as a classical genre."
+          ]
+        }
+      },
+      {
+        "afterId": "seven",
+        "section": {
+          "id": "romen",
+          "kicker": "03",
+          "title": "Romen: the choir becomes a theatre",
+          "paragraphs": [
+            "Petra Gelbart (RomArchive): the Romen Theatre continues the eighteenth- and nineteenth-century tradition of the Romani choirs that aristocrats patronised, but it was “very much a socialist project”. Its predecessors included an operetta in Romani, Romani folk songs and Romani interpretations of Russian music. The theatre’s own tour synopsis, which RomArchive quotes, gives its birth as 16 December 1931. Songs are often sung in Romani, or in a mix of Russian and Romani, and romances are performed as well. A film of the 1970s, Tabor ukhodit v nebo, spread the music and dance styles that took shape there, and the emigration of Russian Roma carried the repertoire to stages in other countries.",
+            "Piotrowska names Ivan Lebedev (1903–1991, also Rom-Lebedev) among the theatre’s founders. She names the singer Lyalya Chernaya (1909–1982) and the guitarist Vava Poliakov (1907–1967) among the prominent musicians who made it their home. Gelbart adds that some of the Romani elite around the theatre were at the vanguard of Romani-language writing in the first part of the twentieth century."
+          ]
+        }
+      }
+    ]
+  },
+  "manele": {
+    "insertSections": [
+      {
+        "afterId": "what",
+        "section": {
+          "id": "names",
+          "kicker": "01b",
+          "title": "Names for the same music",
+          "paragraphs": [
+            "Margaret Beissinger (RomArchive): in the 1970s and 1980s the music was called muzică sîrbească, “Serbian music”, and later muzică turcească, “Turkish music”. The nationalist Communist government outlawed it, and it circulated underground. After the collapse of Communism it emerged openly as muzică orientală, performed almost entirely by lăutari. By the early 2000s it was permanently called manele.",
+            "Beissinger describes the sound. It uses Turkish-derived scales such as hicaz, sometimes with microtones, and virtuosic improvised instrumental passages. The predominant rhythm is the southern Balkan čoček, or kyuchek, in variants of 2/4 and 4/4. The synthesiser provides much of the “oriental” colour, with electric violin, accordion, clarinet, saxophone and drums. Kyuchek is also the rhythm that wedding bands were forbidden to play in Bulgaria in the 1980s, as the Papazov family page shows.",
+            "She names the Romani guitarist Dan Armeancă as the guru of the genre in the 1990s. The vocalists Adrian Copilul Minune and Vali Vijelie had hit after hit. The next wave included Nicolae Guță and Florin Salam, whom she calls the most prominent manelist today. Songlines notes that Armeancă also sang two numbers on Fanfare Ciocărlia’s Iag Bari (2001). Manele became obligatory repertoire at Romani and at Romanian weddings. The solo manea, once a Romani women’s dance with small steps and delicately raised arms, became popular with both genders and all ethnic groups."
+          ]
+        }
+      }
+    ]
+  },
+  "central": {
+    "insertSections": [
+      {
+        "afterId": "boyash",
+        "section": {
+          "id": "folklore-movement",
+          "kicker": "02b",
+          "title": "A folklore movement and the first record",
+          "paragraphs": [
+            "Katalin Kovalcsik (2011; translated from Hungarian) calls 1987 a turning point for Romani music-making in Hungary, the year of the first Kalyi Jag record of arranged Romani folk songs. She calls the release the result of about three decades of civil-rights and cultural-policy work aimed at winning recognition of the Roma as a cultural minority. The folklore movement was started and organised by Ágnes Daróczi, who won the recitation prize at the 1972 Ki mit tud? contest, and by her husband, the lawyer János Bársony.",
+            "Kovalcsik traces the turn towards pop to the 1960s, in workers’ hostels. Romani men from different parts of the country lived there during the week. They played together in their free time and learned one another’s traditions, and radio and then television widened what they knew. Guitars came with the beat movement. Researchers first registered Romani youths playing guitar in the late 1960s and early 1970s, sometimes on instruments they had made themselves. The táncház movement, from 1972, gave another link to the majority culture. Daróczi and Bársony also visited villages and organised ensembles from singing families, modelled on the Hungarian Páva Circle movement.",
+            "Kalyi Jag, from Szatmár and Nagyecsed, was the first really successful ensemble that could hold a stage. It waited eight years for a record, as socialist cultural policy slowly eased its bans, and the record was a revelation to Hungary’s Romani population. Kovalcsik says its arrangements let traditional songs the community loved enter the music carried by the media. She names other ensembles with Nagyecsed roots: Nagyecsedi Fekete Szemek, Romanyi Rota, some members of Ando Drom, Lindri, Vojake Roma and the youth ensemble Ternipe, which stood under Kalyi Jag’s direct influence. Kalyi Jag has its own page on this archive."
+          ]
+        }
+      }
+    ]
+  },
   origins: {
     sections: [
       {
@@ -486,6 +576,97 @@ export const TRADITION_PATCHES: Record<
 };
 
 export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
+  "papazov": {
+    "history": [
+      "Bulgarian Romani wedding music found a public face in Ivo Papazov (b. 1952). Clarinet, 9/8 and 7/8, a floor that never stopped being a wedding.",
+      "Carol Silverman gives his birth name as Ibryam Hapazov. He founded Orkestŭr Trakiya, the “Orchestra from Thrace”, with his cousin Neshko Neshev. In the 1970s and 1980s, she writes, it was the most famous band in Bulgaria, and patrons waited months or even years to book it. Cottrell dates the band to 1974. Yuri Yunakov joined it in the early 1980s. Silverman notes that all the instrumentalists were Turkish-speaking Muslim Roma. Sources spell the surname both Papazov and Papasov.",
+      "Cottrell: his family background is a mixture of Turkish and Romani. His paternal relatives were Turkish-speaking zurna players from what is now northern Greece, and he learned both the clarinet and the zurna as a child. Cottrell describes wedding music as rooted in Bulgarian narodna muzika but infused with Greek, Macedonian, Serbian, Turkish and Romani music and with rock and jazz. It asks for great individual virtuosity, fast tempos and heavy amplification, and Cottrell calls Papazov its most widely recognised star.",
+      "Silverman: purists called wedding music kitsch, and the socialist government prohibited it and kept it out of state media and festivals. Its absence from official media helped it spread through unofficial ones. In the 1980s the state policy of one ethnicity went with a ban on kyuchek, forced name changes among Muslims and bans on the Turkish and Romani languages and on the zurna. By the mid-1980s wedding musicians faced prohibitions, harassment, fines and prison. Trakia’s members were singled out as examples: their cars’ licence plates were confiscated, and they were fined, beaten and jailed. In prison their heads were shaved and they were made to break rock and dig canals. Ágoston dates the campaign to 1984–1989 and says Papazov and his musicians were arrested twice in that time for playing kyuchek.",
+      "Silverman quotes Papazov on the trials: “In sum, they wanted to slap the hand of Romani and Turkish folklore to show that, look, the greatest artists are in jail—the rest of you, be careful.” Silverman reports his recollection that no law existed about kyuchek, so the charges had to be invented: hooliganism and, in his words, “political propaganda”. Cottrell, citing Buchanan, reports that he was imprisoned for “speaking Turkish in public and propagandising Turkish music”.",
+      "Travel from Bulgaria to Yugoslavia was prohibited in the 1980s. Silverman reports Papazov saying that he and the Macedonian Romani musician Ferus Mustafov swapped tunes over the telephone. Ágoston adds that the British impresario Joe Boyd of Hannibal Records organised a sponsored tour of Trakya in Europe and the United States, and that Papazov defined his music as balkanski dzhaz, “Balkan jazz”. Silverman’s book on the 1991 album Balkanology argues that it reached world audiences just as communism fell in Eastern Europe."
+    ],
+    "members": [
+      {
+        "name": "Ivo Papazov",
+        "years": "b. 1952",
+        "role": "Clarinet",
+        "artistSlug": "ivo-papazov",
+        "note": "Kardzhali school."
+      },
+      {
+        "name": "Neshko Neshev",
+        "role": "Co-founder of Trakia (cousin)",
+        "note": "Silverman, 2007."
+      },
+      {
+        "name": "Yuri Yunakov",
+        "role": "Joined Trakia in the early 1980s",
+        "note": "Silverman, 2007."
+      }
+    ]
+  },
+  "kolpakov": {
+    "history": [
+      "The Kolpakov family teaches the semistrunnaya — seven-string guitar, tabor song, choir memory. The trio is the public form of a domestic craft.",
+      "Petra Gelbart (RomArchive): Moscow’s Romani theatre has been the hub of several musical dynasties, and the Kolpakovs are one of them. Alexander (Sasha) Kolpakov, born in 1943, was a seven-string guitarist, composer and singer. He passed the seven-string tradition on to his nephew Vadim.",
+      "The family’s own site gives Alexander’s birth as 15 February 1943 in Buzuluk, in the Orenburg region, into a settled family of Servy, a Romani group found mainly in Ukraine and Russia. His mother sang well, and an uncle on her side, Konstantin Volshaninov, was a professional guitarist, singer and ensemble leader. He began the seven-string guitar at eleven and never had systematic formal training. At seventeen he played in one of the small Romani ensembles that were very popular across the Soviet Union in the 1960s and 1970s. Drafted in 1964, he was assigned to direct a military band.",
+      "After his service he joined the Romen Theatre in Moscow, but left in 1968 after a year. He then spent nearly a decade touring with Romani ensembles, among them those of his uncle Volshaninov and of Nikolay Zhemchuzhny. In 1977 he returned to Romen and soon became its musical director, a post he held for nearly thirty years. The site compares the role to that of the choir leaders of the pre-revolutionary choirs: guitar in hand, the director guided singers and instrumentalists as they performed. In 1990 he founded the Kolpakov Trio. The same site gives his death as 13 November 2025, in Moscow.",
+      "Vadim learned from his uncle and also attended the theatre’s Gilori (“Little Song”) school. In his words to RomArchive (translated from Romani), the school had classes in stage speech, acting, dance, singing and musical instruments. “We did not have many instrumental classes – all the boys wanted to play the guitar.” There was also a class in the Romani language, in which students spoke different dialects but understood one another. The Zingaresca ensemble’s own biography says Vadim joined the theatre at fifteen and worked there for eight years as lead guitarist, actor and dancer.",
+      "RomArchive: the Kolpakovs travelled widely, together and separately, and appeared as soloists in Madonna’s Sticky & Sweet tour of 2008–2009. It says their advocacy led Madonna to make a statement on Romani rights in Romania. Alexander’s grandson, the guitarist Sasha Kolpakov Jr., became Vadim’s protégé. The three have played repertoire from centuries-old Romani pieces and Western art music to popular styles and their own compositions."
+    ],
+    "members": [
+      {
+        "name": "Kolpakov Trio",
+        "years": "from 1990",
+        "role": "Seven-string guitar, voice",
+        "artistSlug": "kolpakov-trio",
+        "note": "Founded by Alexander Kolpakov in 1990 (vadimkolpakov.com)."
+      },
+      {
+        "name": "Alexander (Sasha) Kolpakov",
+        "years": "1943–2025",
+        "role": "Seven-string guitar, voice, composer",
+        "note": "Born in Buzuluk. Musical director of the Romen Theatre for nearly thirty years (vadimkolpakov.com; RomArchive)."
+      },
+      {
+        "name": "Vadim Kolpakov",
+        "role": "Seven-string guitar — nephew and pupil",
+        "note": "RomArchive."
+      },
+      {
+        "name": "Sasha Kolpakov Jr.",
+        "role": "Guitar — Alexander’s grandson",
+        "note": "RomArchive."
+      }
+    ]
+  },
+  "loyko-house": {
+    "history": [
+      "Loyko formed in 1990 and carried Russian Romani violin and song onto the world-music circuit. Another chair of the same eastern family as the Kolpakovs, not the same family.",
+      "Loyko was founded in 1990 by the violinist Sergei Erdenko, at first as a duo with Igor Staroseltsev (ORF; World Music Central). Sources differ on whether it began in Dublin or in London, so this page names no city. The name comes from a character in Maxim Gorky’s story “Makar Chudra”. Erdenko describes Loyko as a gifted violinist who played so soulfully that birds sat on his shoulders and sang along (Ruskeala Symphony festival).",
+      "World Music Central: Erdenko came from a Romani musical family, trained on the violin and later studied acting at GITIS in Moscow. Before Loyko he formed a duo with his classmate Alexey Paperniy, exploring Romani and Jewish repertoire. He joined Moscow’s Romen Theatre, worked with the director Mark Rozovsky and played the musician Sashka in a production of Kuprin’s Gambrinus. He came to see the violin as a dramatic voice that can say more than a script.",
+      "Ireland became an important base, and Celtic elements entered the repertoire (World Music Central). ORF gives the first album as Live in Concert, in 1993. After about ten years abroad Erdenko returned to Russia in 2000 and formed a new line-up with the guitarist Alexey Bezlepkin, the violinist Georgiy Osmolovsky and his niece Leonsia Erdenko. Later the group became a trio again: with the guitarist Mikhail Savichev and the violinist Vladimir Bessonov, and from 2011 with Artur Gorbenko in Bessonov’s place (ORF).",
+      "Erdenko treated the trio as a form of musical theatre, in which improvisation, virtuosity and the interplay of the players carry dramatic weight. Alongside Romani repertoire it drew on classical music, jazz and rock. ORF adds klezmer, Celtic and Irish music, flamenco and east European folklore. World Music Central reports that Erdenko died on 25 September 2026, aged 67, in a hospital in St Petersburg after a long illness."
+    ],
+    "members": [
+      {
+        "name": "Loyko",
+        "years": "formed 1990",
+        "role": "Violin, guitar, voice",
+        "artistSlug": "loyko"
+      },
+      {
+        "name": "Sergei Erdenko",
+        "role": "Violin — founder",
+        "note": "World Music Central, 2026."
+      },
+      {
+        "name": "Igor Staroseltsev",
+        "role": "Partner in the first duo of 1990",
+        "note": "ORF; World Music Central."
+      }
+    ]
+  },
   "nikolic-lakatos": {
     "history": [
       "Ruža Nikolić-Lakatos (1945–2022), Austrian Lovara singer. Hemetek; ICH Austria 2011.",
@@ -538,6 +719,10 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
     history: [
       "Šaban Bajramović (1936–2008), Niš. A popular Romani voice of Yugoslavia, not a brass primás. The songs outlived the rooms.",
       "Library of Congress Homegrown, 16 May 2019: Eva Salina and Peter Stan played that Serbian Roma song-world in Washington. Peter “Perica” Stan is a Serbian/Romanian Roma accordionist. Eva Salina is an American interpreter of Vida Pavlović and of Šaban — a neighbour of this family, not a member.",
+      "He was born in Niš on 16 April 1936 (AllMusic; his producer Dragi Šestić also confirms Niš and 1936). He was orphaned in the Second World War and left school after four years. He lived on his wits and sang at local Romani festivities (The Independent; AllMusic).",
+      "At eighteen he deserted from the Yugoslav army to find a girl he loved. He could not read or write, so he could not write to her (Šestić, World Music Central). Sources give the sentence as five years or five and a half, so this page does not choose. They agree that he spent a year on Goli Otok. There, he said, he learned to read and write, and he played with the prison band (The Independent; The Guardian; AllMusic). Šestić adds that he kept goal for the prison football team and was known as the Black Panther.",
+      "AllMusic: he left prison in 1959 and began to sing in the nightclubs and at the weddings of Niš. His first single, “Pelno me san”, came out in 1964. The Independent translates the title as “I Am Imprisoned” and names his band as the Black Mambas. By his own estimate he composed about 700 songs, among them “Rovena”, “Geljan dade” and “Bele ruže” (AllMusic).",
+      "His success peaked in the 1970s. By the early 1990s competition from turbofolk and piracy had undermined him, and his profile crashed during the Balkan war (The Independent). Šestić, an Amsterdam-based Bosnian producer, found him again, and in 2001 they recorded A Gypsy Legend with Mostar Sevdah Reunion. It opened an international career. He toured the United States in 2004, his first and only tour there (AllMusic), and he was a guest on Fanfare Ciocărlia’s Queens and Kings (2007; The Independent). The album Saban appeared weeks before he died of heart failure at his home in Niš on 8 June 2008 (The Guardian; AllMusic).",
     ],
   },
   kocani: {
@@ -546,6 +731,8 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
     history: [
       "The Kočani Orkestar began as town wedding brass (1930s in family memory) and became a European festival name in the 1990s.",
       "Macedonian notices name Naat (Neat) Veliov as trumpet and leader: born Kočani, 25 May 1957, grandfather Ahmet on trumpet. English Wikipedia: he led until 2000; later line-ups kept the name. Two public names (King Naat Veliov Original Kočani Orkestar and Kočani Orkestar on Crammed) are not two families.",
+      "Crammed Discs, the band’s label, gives its own account. The orchestra comes from the town of Kočani and was founded by the trumpet player Naat Veliov. It surprised Western audiences in 1997 with L’Orient est rouge. Its sound rests on a rhythm section of a drummer and four tubas, and on asymmetrical rhythms in 7/8 and 9/8, which the label says are called aksak in traditional Turkish music. The original repertoire drew on tunes from different parts of the Balkans and on Turkish and Bulgarian rhythms, with a hint of Latin colour. The label also says that such brass bands were created in the nineteenth century in imitation of the military bands of the Turkish janissaries.",
+      "In the label’s telling, the album Alone at My Wedding came after a rejuvenated line-up took over: Veliov left and formed a separate band, Naat Veliov’s Original Koçani Orkestar. The new repertoire took in the “salon music” played at wedding parties in Macedonia, with darbuka, banjo and clarinet added to the brass. The label lists a cover of its tunes by Zach Condon of Beirut, a track in the film Borat, and a visit to Bucharest to join Taraf de Haïdouks on the live album Band of Gypsies. The label’s spelling is Koçani. This page keeps Kočani.",
     ],
     members: [
       {
@@ -714,6 +901,10 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
       "Varga Gusztáv, speaking there for the ensemble: the founding was a “küldetés” — a sending. They meant Roma song and dance to stand in public culture. In 1979 the ensemble received the title Népművészet Ifjú Mestere.",
       "This page files that public group. It does not invent a family tree around the name.",
       "Rombase (Kovalcsik): first Hungaroton record 1987, Gypsy Folk Songs from Hungary. Young Masters of Folk Art 1979; the disc came later. Other public groups of this inward song sit on their own pages: Ternipe, Ando Drom, Rományi Rota, Kanizsa Csillagai. Not the café book.",
+      "Katalin Kovalcsik (cigany-zene.hu, 2011; translated from Hungarian) calls Kalyi Jag the most representative ensemble of Hungarian Romani folklore. Its Romani members began making music in workers’ hostels in Budapest. At first the ensemble played mainly in hostels, youth clubs, camps and community centres. It received its licence to operate in 1980. Radio recordings followed, then a first tour abroad, to the Netherlands, in 1981. In 1982 it played for the first time at the táncház meeting in the Budapest Sportcsarnok.",
+      "Kovalcsik names the early line-up: Varga Gusztáv (Nagyecsed), Balogh József (Újfehértó), Balogh’s wife Künstler Ágnes (from Budapest, of Hungarian origin) and Balogh Béla (Nagyecsed; 1958–1996). She adds that the Nagyecsed song tradition was only one of the things Kalyi Jag built on. The others were the members’ own family traditions, their schooling, the Romani and non-Romani music they met in the hostels, and the pop of the period.",
+      "The first record appeared in 1987, eight years after the Young Masters title, as socialist cultural policy gradually eased its bans. Kovalcsik writes that it was a revelation for Hungary’s Romani population. Thirty thousand copies sold within a month, and in 1989 it went gold. Her discography lists four Hungaroton records: Gypsy Folk Songs from Hungary (1987), Lungoj o drom angla mande (1989), Karingszo me phirav (1992) and O suno (1993).",
+      "From 1993 the ensemble took part in the Magnetenshow, a German–Austrian production that invited professional Romani ensembles from several countries. Kovalcsik names Esma Redžepova’s group and the group of the Spanish flamenco dancer María Serrano among them. In six months Kalyi Jag gave 138 concerts in Austria, Germany and Switzerland, with solo, pair and stick-dance choreography as well as songs.",
     ],
     members: [
       {
@@ -748,6 +939,9 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
       "Digi24, 3 April 2021: born 16 October 1938 in Vărbilău, Prahova. Father Dumitru Luncă, violinist of the Army Orchestra in Ploiești. She began to sing in 1951 with her father. From 1953, soloist of the workers’ folk orchestra at the Băicoi club.",
       "From 1993 she left the lăutărească stage and sang only at Pentecostal services in Bucharest. Digi24.",
       "Asphalt Tango: from Vărbilău in the Prahova valley; father the violinist Dumitru Luncă. Birth year 1938 matches Digi24. How many siblings Dumitru had is not settled here — six in some Romanian notices, twelve in the label note. That count is listed under Later.",
+      "AGERPRES, 3 April 2021 (a biographical note drawing on other Romanian sites): from 1955 to 1957 she made her first recordings for Romanian Radio, where she made her debut with “Pe deasupra casei mele”. She was well known by the age of seventeen, working with the Flacăra Prahovei orchestra of the Ploiești Philharmonic, conducted by the violinist George Botez. At nineteen, Electrecord invited her to record a first album of four tracks. Its main song was “Dă-mi drumul nevastă-n casă”.",
+      "AGERPRES: in 1964 she married the accordionist Ion Onoriu, and they had four children. From 1973 to the end of her career she recorded with her husband’s ensemble, which later added the clarinettist Mieluță Bibescu, the trumpeter Costel Vasilescu and the cimbalom player Toni Iordache. Her first concert abroad was in Israel in 1980. Berlin (1982), New York (1983), Paris and Madrid (both 1992) followed.",
+      "AGERPRES places her with Dona Dumitru Siminică, Romica Puceanu and Victor Gore in the classic generation of urban (mahala) lăutărească. It lists Electrecord recordings from 1959 to 1991, among them the albums Gipsy Songs (1974) and Măi neicuță din Pitești (1983). In 1991 she and Onoriu organised what AGERPRES calls the largest concert of urban lăutărească in Romanian history, at the Dinamo stadium in Bucharest. At the end of the 1990s the Electrecord recordings reached Britain and BBC radio, with the album Gabi Luncă – Sounds From a Bygone Age Vol. 5. In 2002 she was nominated for the Listeners Award in the world-music category.",
     ],
     members: [
       {
@@ -826,6 +1020,9 @@ export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
       "Songlines (Garth Cartwright, 14 October 2021) and the Kennedy Center artist note: in 1996 the German sound engineer Henry Ernst came to the village and put that brass on a world stage as Fanfare Ciocărlia. Songlines: “fanfare” is the Romanian word for a brass band; “ciocărlia” means lark.",
       "Public from 1996. Cousin to Balkan truba, not to the string taraf of Clejani.",
       "The Devil Rides Again, 2025. Asphalt Tango shop. Fanfare Ciocărlia with Canadian guitarist Adrian Raso. A second record after Devil’s Tale (2014). Not a concert diary.",
+      "Songlines (Garth Cartwright, 2021): brass bands are rarely found in Romania, except in this part of Moldavia. The band say they learned from their fathers, who learned from theirs. Cartwright suggests that Russian military bands may have had an influence, and writes that the tradition “goes back a couple of centuries”. Until Henry Ernst, whom he describes as a young East German sound engineer, arrived in 1996, the village musicians had played only at local weddings and funerals.",
+      "Ernst booked a tour that he imagined to be a one-off. The audiences reacted so strongly that the band became a fixture on the world-music circuit. Berlin’s Piranha label signed them, and the debut album Radio Pașcani came out in 1998. Baro Biao: World Wide Wedding followed in 1999 and Iag Bari in 2001. Iag Bari took in a version of Louis Armstrong’s “West End Blues”, two vocals from the Bucharest singer Dan Armeancă and “Lume, lume” with the Bulgarian vocal group Angelite. Ralf Marschalleck’s documentary Iag Bari: Brass on Fire followed the band from the village on tours of Europe and Japan. Gili Garabdi (2005) was the first record on their new label, Asphalt Tango. After years on the road the band spent a year back in the village, and most members then lived in houses of a kind the locals had never seen (Songlines).",
+      "The Independent’s obituary of Šaban Bajramović lists his guest appearance on the band’s Queens and Kings (2007). His page is on this site, under Bajramović.",
     ],
   },
   "reyes-baliardo": {
@@ -1566,6 +1763,23 @@ export const NEW_SOURCES: {
     group: "flamenco",
     items: [
       {
+        "id": "blanes-2006-r3",
+        "kind": "article",
+        "title": "The atheist anthropologist: Believers and non-believers in anthropological fieldwork",
+        "credit": "Ruy Llera Blanes, Social Anthropology 14(2)",
+        "year": "2006",
+        "url": "https://www.ics.ulisboa.pt/file/4567/download?token=2OAUOtr5",
+        "used": "Alabanzas chapter: origin of the Filadelfia church in France, Spain in the 1960s, Portugal from the 1970s and recognised in 1979; the Madrid church known as the ‘Artists’ Church’ (footnote 3 and fieldwork account)."
+      },
+      {
+        "id": "musee-protestant-lecossec-r3",
+        "kind": "web",
+        "title": "Clément Le Cossec (1921–2001)",
+        "credit": "APATZI, Musée protestant",
+        "url": "https://museeprotestant.org/en/notice/clement-le-cossec-1921-2001/",
+        "used": "Alabanzas chapter: Le Cossec’s first contacts in 1947, work from 1950, the first Romani preachers, the movement’s autonomy."
+      },
+      {
         "id": "bne-camaron-2017",
         "kind": "web",
         "title": "25 años sin Camarón de la Isla",
@@ -1604,6 +1818,175 @@ export const NEW_SOURCES: {
   {
     group: "east",
     items: [
+      {
+        "id": "independent-bajramovic-r3",
+        "kind": "web",
+        "title": "Saban Bajramovic: ‘Gypsy king’ of Serbia (obituary)",
+        "credit": "The Independent",
+        "url": "https://www.independent.co.uk/news/obituaries/saban-bajramovic-gypsy-king-of-serbia-845067.html",
+        "used": "Bajramović family page: orphaned, four years of school, deserted at eighteen, a year on Goli Otok, first recording 1964, the band, 1990s decline, Šestić, 2007 guest appearance on Fanfare Ciocărlia."
+      },
+      {
+        "id": "guardian-bajramovic-2008-r3",
+        "kind": "web",
+        "title": "Šaban Bajramović (obituary)",
+        "credit": "Garth Cartwright, The Guardian",
+        "year": "2008",
+        "url": "https://www.theguardian.com/music/2008/aug/15/serbia",
+        "used": "Bajramović family page: a year on Goli Otok, learned to read and write there, died of heart failure at home in Niš."
+      },
+      {
+        "id": "allmusic-bajramovic-r3",
+        "kind": "web",
+        "title": "Saban Bajramovic — Biography",
+        "credit": "Jason Ankeny, AllMusic",
+        "url": "https://www.allmusic.com/artist/saban-bajramovic-mn0000468670",
+        "used": "Bajramović family page: born Niš 16 April 1936; released 1959; debut single 1964; his own estimate of 700 songs; A Gypsy Legend 2001; US tour 2004; died 8 June 2008."
+      },
+      {
+        "id": "wmc-sestic-2008-r3",
+        "kind": "web",
+        "title": "Producer Dragi Sestic Talks About Saban Bajramovic",
+        "credit": "Dragi Šestić, World Music Central",
+        "year": "2008",
+        "url": "https://worldmusiccentral.org/2008/06/11/producer-dragi-sestic-talks-about-saban-bajramovic/",
+        "used": "Bajramović family page: birth in Niš in 1936; why he deserted; the prison football team and the name Black Panther."
+      },
+      {
+        "id": "songlines-fanfare-2021-r3",
+        "kind": "web",
+        "title": "Fanfare Ciocărlia: A Beginner’s Guide",
+        "credit": "Garth Cartwright, Songlines",
+        "year": "2021",
+        "url": "https://www.songlines.co.uk/content/features/fanfare-ciocarlia-a-beginners-guide",
+        "used": "Zece Prăjini family page: brass bands rare in Romania outside this part of Moldavia; learned from fathers; first tour; records 1998–2005; Dan Armeancă on Iag Bari; the band back in the village."
+      },
+      {
+        "id": "silverman-muzikologija-2007-r3",
+        "kind": "article",
+        "title": "Bulgarian wedding music between folk and chalg: Politics, markets and current directions",
+        "credit": "Carol Silverman, Muzikologija 7",
+        "year": "2007",
+        "url": "https://doi.org/10.2298/muz0707069s",
+        "used": "Papazov family page: Trakia, the 1980s bans and prosecutions, the Mustafov telephone exchange, Papazov’s own words."
+      },
+      {
+        "id": "silverman-balkanology-r3",
+        "kind": "book",
+        "title": "Ivo Papazov’s Balkanology (introduction)",
+        "credit": "Carol Silverman",
+        "url": "https://www.perlego.com/book/2013659/ivo-papazovs-balkanology-pdf",
+        "used": "Papazov family page: birth name as given by Silverman; Orkestŭr Trakiya the most famous band of the 1970s–80s; the 1991 album Balkanology; the players as Turkish-speaking Muslim Roma."
+      },
+      {
+        "id": "cottrell-clarinet-2006-r3",
+        "kind": "book",
+        "title": "The Clarinet and its Players in Eastern Europe and Greece",
+        "credit": "S. J. Cottrell, in R. Heaton (ed.), The Versatile Clarinet, Routledge",
+        "year": "2006",
+        "url": "https://openaccess.city.ac.uk/id/eprint/3983/",
+        "used": "Papazov family page: family background, zurna and clarinet, Trakiya put together in 1974, imprisonment (citing Buchanan 1996)."
+      },
+      {
+        "id": "agoston-folklore-r3",
+        "kind": "article",
+        "title": "Improvisation and Variation: Post Communist Bulgaria Challenges National Folklore Tradition",
+        "credit": "Ágoston, Folklore: Electronic Journal of Folklore 39",
+        "url": "https://www.folklore.ee/folklore/vol39/agoston.pdf",
+        "used": "Papazov family page: the 1984–1989 campaign, two arrests, the Joe Boyd tour, “Balkan jazz”. Author’s full name still to be confirmed."
+      },
+      {
+        "id": "crammed-kocani-r3",
+        "kind": "web",
+        "title": "Koçani Orkestar — artist biography",
+        "credit": "Crammed Discs",
+        "url": "http://www.crammed.be/index.php?art_id=76&bio=full&id=34",
+        "used": "Kočani family page: label’s account of L’Orient est rouge (1997), the line-up and rhythms, the split with Naat Veliov, Alone at My Wedding, collaborations. A label biography, so used as the label’s own account."
+      },
+      {
+        "id": "romarchive-kolpakov-r3",
+        "kind": "web",
+        "title": "The Kolpakov Family",
+        "credit": "Petra Gelbart, RomArchive",
+        "url": "https://www.romarchive.eu/en/music/russia/kolpakov-family/",
+        "used": "Kolpakov family page: Alexander and Vadim Kolpakov, the Gilori school (Vadim Kolpakov’s words, translated from Romani), Madonna tour 2008–09, the next generation."
+      },
+      {
+        "id": "kolpakov-alexander-r3",
+        "kind": "web",
+        "title": "Alexander Kolpakov",
+        "credit": "vadimkolpakov.com (the family’s own site)",
+        "url": "https://vadimkolpakov.com/alexander-kolpakov",
+        "used": "Kolpakov family page and Russia chapter: birth, family, career at the Romen Theatre, Kolpakov Trio 1990, death 13 November 2025, the guitar’s tuning."
+      },
+      {
+        "id": "zingaresca-artists-r3",
+        "kind": "web",
+        "title": "About the Artists — Zingaresca Ensemble",
+        "credit": "Zingaresca Ensemble (the performers’ own site)",
+        "url": "https://www.zingaresca.info/artists",
+        "used": "Kolpakov family page: Vadim Kolpakov’s training and eight years at the Romen Theatre."
+      },
+      {
+        "id": "timofeyev-ensembles-r3",
+        "kind": "web",
+        "title": "Ensembles — Zingaresca",
+        "credit": "Oleg Timofeyev (own site)",
+        "url": "https://russian-guitar.com/ensembles/",
+        "used": "Russia chapter: Timofeyev’s dissertation title; Vysotsky, Orekhov and Kolpakov repertoire."
+      },
+      {
+        "id": "orf-loyko-2016-r3",
+        "kind": "web",
+        "title": "Loyko – Portrait",
+        "credit": "ORF Volksgruppen, from the Gypsy Music Network",
+        "year": "2016",
+        "url": "https://volksgruppen.orf.at/v2/roma/stories/2758124/",
+        "used": "Loyko family page: duo of 1990, first album 1993, later line-ups, styles. Translated from German."
+      },
+      {
+        "id": "wmc-erdenko-2026-r3",
+        "kind": "web",
+        "title": "Sergei Erdenko, Romani Violinist and Founder of Loyko, Dies at 67",
+        "credit": "World Music Central",
+        "year": "2026",
+        "url": "https://worldmusiccentral.org/sergei-erdenko-romani-violinist-and-founder-of-loyko-dies-at-67/",
+        "used": "Loyko family page: Erdenko’s training and theatre work, founding 1990, Ireland, 2000 line-up, death 25 September 2026. A single source; to be confirmed against a second notice."
+      },
+      {
+        "id": "ruskeala-loyko-r3",
+        "kind": "web",
+        "title": "Trio Loyko",
+        "credit": "Ruskeala Symphony festival",
+        "url": "https://ruskeala-symphony.com/en/page/loiko",
+        "used": "Loyko family page: the name taken from Gorky’s “Makar Chudra”."
+      },
+      {
+        "id": "romarchive-romen-r3",
+        "kind": "web",
+        "title": "Teatr Romen – Moscow’s Romen Theatre",
+        "credit": "Petra Gelbart, RomArchive",
+        "url": "https://www.romarchive.eu/en/music/russia/teatr-romen-moscows-romen-theatre/",
+        "used": "Russia chapter: the Romen Theatre as heir to the choirs and a socialist project; its own date of 16 December 1931; repertoire; the 1970s film."
+      },
+      {
+        "id": "piotrowska-2022-r3",
+        "kind": "article",
+        "title": "Tsyganshchina (цыганщина) and Romani Musicians in Tsarist, Soviet and Post-Soviet Russia: Change and Continuity",
+        "credit": "Anna G. Piotrowska, European History Quarterly (SAGE)",
+        "year": "2022",
+        "url": "https://journals.sagepub.com/doi/10.1177/02656914221097293",
+        "used": "Russia chapter: after 1917; the label tsyganshchina; emigration; factory clubs; Leningrad Ethnographic Theatre; Romen; Lebedev, Chernaya, Poliakov; the seven-string guitar as a marker."
+      },
+      {
+        "id": "shapoval-2023-r3",
+        "kind": "article",
+        "title": "Repertoire control of pre-war Roma pop: from aesthetic to ideological criteria",
+        "credit": "V. V. Shapoval, Bulletin of the Moscow City Pedagogical University",
+        "year": "2023",
+        "url": "https://vestnik-historicalsciences.mgpu.ru/2024/02/15/repertoire-control-of-pre-war-roma-pop-from-aesthetic-to-ideological-criteria/?lang=en",
+        "used": "Russia chapter: Glavrepertkom control of stage and gramophone repertoire; translation demanded; the shift to ideological criteria; romance rehabilitated in 1939. Abstract only."
+      },
       {
         "id": "unesco-at-lovara",
         "kind": "web",
@@ -1879,6 +2262,15 @@ export const NEW_SOURCES: {
     group: "hungary",
     items: [
       {
+        "id": "kovalcsik-kalyi-2011-r3",
+        "kind": "article",
+        "title": "A folklórzenétől a rockoperáig – A Kalyi Jag jelentősége és helye a magyarországi és európai cigány népzenei együttesek között",
+        "credit": "Katalin Kovalcsik, cigany-zene.hu",
+        "year": "2011",
+        "url": "https://cigany-zene.hu/2011/01/kovalcsik-katalin-a-folklorzenetol-a-rockoperaig-a-kalyi-jag-jelentosege-es-helye-a-magyarorszagi-es-europai-cigany-nepzenei-egyuttesek-kozott/",
+        "used": "Kalyi Jag family page and the Central Europe chapter: hostels, licence 1980, tour 1981, táncház 1982, line-up, record sales and discography 1987–1993, Magnetenshow 1993; Daróczi–Bársony folklore movement; hostels and guitars; Nagyecsed offshoots. Translated from Hungarian."
+      },
+      {
         id: "fiddle-channel-2020",
         kind: "video",
         title: "Hungarian Gypsy Music?",
@@ -1961,6 +2353,23 @@ export const NEW_SOURCES: {
   {
     group: "lautari",
     items: [
+      {
+        "id": "agerpres-lunca-2021-r3",
+        "kind": "web",
+        "title": "A murit Gabi Luncă (fişă biografică)",
+        "credit": "AGERPRES (Cristian Anghelache)",
+        "year": "2021",
+        "url": "https://agerpres.ro/documentare/2021/04/03/a-murit-gabi-lunca-fisa-biografica--690251",
+        "used": "Gabi Luncă family page: first radio recordings 1955–57, Electrecord album, marriage 1964, ensemble from 1973, tours 1980–1992, Dinamo concert 1991, Sounds From a Bygone Age Vol. 5, Listeners Award nomination 2002. AGERPRES cites folclor-romanesc.ro, bestmusic.ro and starmania.ro for parts of the note."
+      },
+      {
+        "id": "romarchive-manele-r3",
+        "kind": "web",
+        "title": "Manele",
+        "credit": "Margaret Beissinger, RomArchive",
+        "url": "https://www.romarchive.eu/en/music/balkan/manele/",
+        "used": "Manele chapter: earlier names, outlawing and underground circulation, scales and rhythm, instruments, names of the 1990s and 2000s, the solo manea dance."
+      },
       {
         id: "digi24-lunca",
         kind: "web",
