@@ -178,6 +178,41 @@ export const NEW_CHAPTERS: NewChapter[] = [
       }
     ]
   },
+  {
+    "slug": "kalbelia",
+    "catalog": "14",
+    "traditionSlug": "kalbelia",
+    "title": "Kalbelia: from the village door to the festival stage",
+    "lede": "The Kalbelia dance is a snake handlers’ tradition that reached public stages in the twentieth century. This chapter follows how, and what its best-known dancer says about the name.",
+    "sections": [
+      {
+        "id": "occupation",
+        "kicker": "01",
+        "title": "The trade behind the dance",
+        "paragraphs": [
+          "UNESCO’s nomination file describes the traditional life. Kalbelia men carried cobras in cane baskets from door to door, while the women sang, danced and asked for alms. The stories they told revered the cobra and argued against killing it. If a snake entered a house, a Kalbelia was called to take it away without harm, using music. The file calls the Kalbelia a community on the fringe of mainstream society. After the Wildlife Act, they moved away from snake handling, and many members of the community now work in the fields or elsewhere (UNESCO, nomination file 00340)."
+        ]
+      },
+      {
+        "id": "name",
+        "kicker": "02",
+        "title": "One dance, two names",
+        "paragraphs": [
+          "The dancer Gulabo Sapera says she dislikes the word Kalbeliya and calls the dance Sapera dance, after the movements of snakes. In her account, Kalbeliya is a negative term meaning “friends of death”, because snakes were linked with kaal, death, and the people who lived with them were named for it (The Indian Express, 2016). This is her explanation, and the archive gives it as hers. UNESCO uses Kalbelia, and so does this archive."
+        ]
+      },
+      {
+        "id": "stage",
+        "kicker": "03",
+        "title": "A dancer on the public stage",
+        "paragraphs": [
+          "Gulabo Sapera says she danced on bare ground at Holi, where onlookers threw coins, until 1985. That year, she says, officials of the Rajasthan tourism department saw her at the Pushkar fair and persuaded her father to let her, then thirteen, dance on a stage for the first time. She went on to perform abroad, and later worked with the French composer Thierry “Titi” Robin, with whom she released the album Rakhi in 2002 (The Indian Express, 2016).",
+          "The date of her first appearance in the United States is given differently in different accounts, so it is not dated here. The Joncheere research cited on the style page dates the formation of the public women’s dance to the early 1980s, a period that includes her stage debut in the Pushkar account. The archive keeps both accounts side by side.",
+          "In January 2016 she received the Padma Shri, the Indian state honour. The Indian Express reported that she was the first person from her community to be given it. She said she felt more responsible for preserving and promoting the art, and that she did not want to copyright the dance, because she did not own it (The Indian Express, 2016)."
+        ]
+      }
+    ]
+  },
 ];
 
 export type ChapterInsert = {
@@ -1416,6 +1451,15 @@ export const NEW_SOURCES: {
   {
     group: "transmission-new",
     items: [
+      {
+        "id": "indianexpress-gulabo-2016",
+        "kind": "article",
+        "title": "Padma Shri recipient Gulabo: Sapera dance has a beginning but no end, it just goes on and on",
+        "credit": "Mahim Pratap Singh, The Indian Express",
+        "year": "2016",
+        "url": "https://indianexpress.com/article/india/india-news-india/padma-shri-recipient-gulabo-sapera-dance-has-a-beginning-but-no-end-it-just-goes-on-and-on/",
+        "used": "Kalbelia chapter: Gulabo’s own account of the name Kalbeliya, the Pushkar fair in 1985, the Padma Shri 2016, the Rakhi album 2002 with Thierry Robin. Personal testimony, attributed to her. Her account of her birth is left out. The US festival date differs from Joncheere, so it is left out."
+      },
       {
         "id": "our-migration-story-1530",
         "kind": "web",
