@@ -167,6 +167,13 @@ export const TRADITION_PATCHES: Record<
       "The UNESCO text is the nomination that India submitted. Joncheere’s research, filed above, dates the public women’s dance to the early 1980s. Read the two side by side.",
     ],
   },
+  "russian-romani": {
+    extraAbout: [
+      "The professional choir began on a noble estate. In the 1770s Count Alexei Orlov had Ivan Sokolov form a choir from Romani serfs on his estate near Moscow. Sources give 1774 or 1775, and Anna Piotrowska calls this first choir semi-legendary. The singers were freed in 1807 and moved to Moscow. Under Ivan’s nephew Ilya Sokolov the ensemble became known as the Sokolovsky choir, the model for the choirs that followed (Piotrowska 2022; Council of Europe factsheet on Romani history).",
+      "Choirs were organised along family lines, and leadership usually passed down the male line. Families such as the Sokolovs and the Shishkins became musical dynasties. After the war of 1812 the choirs moved from estates and officers’ gatherings into taverns and restaurants. Moscow’s Yar restaurant became famous for them (Piotrowska 2022; Scott 2008; Russian Commission for UNESCO).",
+      "Theatre Romen grew out of the choir world. Georgy and Ivan Lebedev, from hereditary choir families, proposed a Romani theatre studio. The Indo-Romen studio opened in Moscow in January 1931 and became Theatre Romen after its first production, Life on Wheels. Its first plays were by Romani playwrights and performed in Romani. From 1937, under Mikhail Yanshin, it added Russian and foreign classics in Russian (Theatre Romen; Russian Commission for UNESCO). In Leningrad, about forty Romani performers joined the Ethnographic Theatre in 1929 (Piotrowska 2022).",
+    ],
+  },
   "german-sinti-song": {
     extraAbout: [
       "Musik Deutscher Zigeuner LPs, Da Camera Song: Schnuckenack Reinhardt Quintett volume 1, February 1969; volume 4, April 1972. Siv B. Lie: the term Gypsy jazz came into usage in the 1970s after that Sinti revival.",
@@ -1203,6 +1210,53 @@ export const NEW_SOURCES: {
     used?: string;
   }[];
 }[] = [
+  {
+    group: "east",
+    items: [
+      {
+        id: "piotrowska-tsyganshchina-2022",
+        kind: "article",
+        title: "Tsyganshchina and Romani Musicians in Tsarist, Soviet and Post-Soviet Russia: Change and Continuity",
+        credit: "Anna G. Piotrowska, European History Quarterly",
+        year: "2022",
+        url: "https://journals.sagepub.com/doi/10.1177/02656914221097293",
+        used: "Russian Romani romances: Orlov / Ivan Sokolov choir (1774, called semi-legendary), freed 1807, Ilya Sokolov and the Sokolovsky choir, family dynasties (Sokolovs, Shishkins), Leningrad Ethnographic Theatre 1929, Indo-Romen 1931.",
+      },
+      {
+        id: "coe-russia-romani-history",
+        kind: "web",
+        title: "Factsheets on Romani History: Russian Empire",
+        credit: "Council of Europe",
+        url: "https://rm.coe.int/russian-empire-factsheets-on-romani-history/16808b1a40",
+        used: "Russian Romani romances: Orlov choir at Pushkino (gives 1775), Ivan then Ilya Sokolov, serfs freed, move to Moscow. The founding year differs from Piotrowska, so the page says 1770s.",
+      },
+      {
+        id: "scott-gypsy-choir-2008",
+        kind: "article",
+        title: "The Nineteenth-Century Russian Gypsy Choir and the Performance of Otherness",
+        credit: "Erik R. Scott, ISEEES, UC Berkeley",
+        year: "2008",
+        url: "https://iseees.berkeley.edu/sites/default/files/2008-08-scott.pdf",
+        used: "Russian Romani romances: after 1812 the choirs move from estate and officers’ gatherings to the traktir (tavern).",
+      },
+      {
+        id: "teatr-romen-history",
+        kind: "web",
+        title: "О театре (About the theatre)",
+        credit: "Theatre Romen, Moscow",
+        url: "https://teatr-romen.ru/teatr-history/",
+        used: "Russian Romani romances: Indo-Romen studio opened 24 January 1931; idea of Georgy and Ivan Lebedev; Life on Wheels; first plays in Romani by Romani playwrights.",
+      },
+      {
+        id: "unesco-ru-romen",
+        kind: "web",
+        title: "Following the Romani Star",
+        credit: "Commission of the Russian Federation for UNESCO",
+        url: "https://unesco.ru/en/news/47-romen-theatre/",
+        used: "Russian Romani romances: Yar restaurant; Nikolai Shishkin’s troupe; Yanshin from 1937 adds Russian and foreign classics in Russian.",
+      },
+    ],
+  },
   {
     group: "transmission-new",
     items: [
