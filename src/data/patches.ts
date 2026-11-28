@@ -487,6 +487,13 @@ export const TRADITION_PATCHES: Record<
 };
 
 export const FAMILY_PATCHES: Record<string, Record<string, unknown>> = {
+  "pavon": {
+    "history": [
+      "Pastora Pavón (1890–1969), La Niña de los Peines, Seville. A Gitana cantaora who set a standard for cante that later generations still study.",
+      "Her name was Pastora María Pavón Cruz. She was born in Seville on 10 February 1890 and died there on 26 November 1969. Her recordings, all on 78 rpm discs, cover forty years, from 1910 to 1950, and more than 170 cantes, among them seguiriyas, soleá, tientos, tarantas, bulería, malagueñas, sevillanas and saetas. The Andalusian government has declared them a cultural asset (bien de interés cultural).",
+      "The same text says that critics called her the most complete and outstanding cantaora of her time. Among her friends were the composer Manuel de Falla, the poet Federico García Lorca and the painter Julio Romero de Torres. She worked with guitarists including Melchor de Marchena, Ramón Montoya and Niño Ricardo. The decree stresses her place as a woman and a Gitana in the flamenco world (Junta de Andalucía, translated from Spanish)."
+    ]
+  },
   "amaya": {
     "history": [
       "Carmen Amaya was born in Barcelona in 1913, Gitana. Her footwork and presence took flamenco dance around the world. The public image of baile gitano in the twentieth century is still, in part, hers.",
@@ -1544,6 +1551,14 @@ export const NEW_SOURCES: {
   {
     group: "flamenco",
     items: [
+      {
+        "id": "junta-nina-peines-bic",
+        "kind": "web",
+        "title": "Las grabaciones de La Niña de los Peines, declaradas bien de interés cultural",
+        "credit": "Junta de Andalucía, Consejo de Gobierno",
+        "url": "https://www.juntadeandalucia.es/consejo/970599.htm",
+        "used": "Pavón family page: full name, birth and death dates, recordings 1910-1950 (more than 170 cantes), palos, friends and guitarists, the decree’s wording. The page is undated, so no date for the declaration is given. In Spanish; translated."
+      },
       {
         "id": "visitemporda-amaya",
         "kind": "web",
