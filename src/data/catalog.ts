@@ -352,6 +352,8 @@ export function artistCountries(a: Artist): string[] {
   if (raw.includes("finland")) add("Finland");
   if (raw.includes("slovak")) add("Slovakia");
   if (raw.includes("czech")) add("Czechia");
+  if (raw.includes("england")) add("England");
+  if (raw.includes("india")) add("India");
   return found;
 }
 export function neighboursOf(family: FamilyHouse) {

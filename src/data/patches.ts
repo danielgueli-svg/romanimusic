@@ -1254,6 +1254,41 @@ export const ARTIST_PATCHES: Record<string, Record<string, unknown>> = {
 
 export const NEW_ARTISTS: Record<string, unknown>[] = [
   {
+    "slug": "betsy-holland",
+    "name": "Betsy Holland",
+    "role": "Voice — English Gypsy song",
+    "country": "England (Devon)",
+    "traditionSlug": "romanichal-traveller",
+    "bio": "A Romani Gypsy singer heard by the collector Cecil Sharp in Devon in 1907. Sharp wrote: “Talk of folk-singing! It was the finest and most characteristic bit of singing I had ever heard.” No dates of birth or death are filed here. Her photograph is held by the Vaughan Williams Memorial Library (The Conversation, 2024)."
+  },
+  {
+    "slug": "phoebe-smith",
+    "name": "Phoebe Smith",
+    "years": "1913–2001",
+    "role": "Voice — English Gypsy ballad and lyric song",
+    "country": "England (Kent, Suffolk)",
+    "traditionSlug": "romanichal-traveller",
+    "bio": "Born in Faversham, Kent, a daughter of the Scamp family. She learned many songs from her elder sisters and from her uncle Oliver Scamp, and later settled near Woodbridge, Suffolk, with her husband Joe, a scrap dealer who played the fiddle. The BBC recorded her brother Charlie Scamp in the early 1950s, and he named her, which brought her to the attention of collectors. Peter Kennedy recorded her at home in Melton in July 1956, including “A Blacksmith Courted Me”, which Shirley Collins learned from her. Paul Carter and Frank Purslow recorded her in 1969 for the LP Once I Had a True Love. Mike Yates said that only the Scottish Traveller Jeannie Robertson could rival her among female singers he had heard (East Anglian Traditional Music Trust; Mainly Norfolk)."
+  },
+  {
+    "slug": "mary-ann-haynes",
+    "name": "Mary Ann Haynes",
+    "years": "d. 1977",
+    "role": "Voice — English Gypsy song; flower seller",
+    "country": "England (Brighton, Sussex)",
+    "traditionSlug": "romanichal-traveller",
+    "bio": "The daughter of a horse dealer, she travelled to fairs with her father as a girl and later settled in Brighton, where she sold flowers. Mike Yates recorded her at her home in Brighton from 1972 and said that she gave him close to a hundred songs, and that he had probably not scratched the surface of her store. Her recordings appear on Songs of the Open Road (Topic, 1975) and Sussex Harvest (Topic, 1975). They include “All Through Mi Rakli”, a short Anglo-Romani song that Yates describes as one English Gypsies kept to themselves. She died in 1977 (Topic sleeve notes by Mike Yates; Mainly Norfolk)."
+  },
+  {
+    "slug": "gulabo-sapera",
+    "name": "Gulabo Sapera",
+    "years": "b. 1972",
+    "role": "Dance — Kalbelia (Sapera dance)",
+    "country": "India (Rajasthan)",
+    "traditionSlug": "kalbelia",
+    "bio": "A Kalbelia dancer from Rajasthan, born into a community of snake handlers. By her own account she first danced on a stage at the Pushkar fair in 1985, aged thirteen, and later performed abroad. She prefers the name Sapera dance to Kalbeliya dance. She released the album Rakhi with the French composer Thierry “Titi” Robin in 2002, and received the Padma Shri in 2016, reported as the first given to a person from her community (The Indian Express, 2016). See the history chapter on the Kalbelia page for how her account sits beside other research."
+  },
+  {
     slug: "kalyi-jag",
     name: "Kalyi Jag",
     years: "from 1978",
