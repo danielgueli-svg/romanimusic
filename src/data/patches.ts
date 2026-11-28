@@ -122,7 +122,7 @@ export const CHAPTER_PATCHES: Record<
       {
         id: "unheard",
         extraParagraphs: [
-          "Even what was recorded can drop out of sight in the catalogue. In Britain, songs recorded from Romani Gypsy and Traveller singers and held in national and regional sound archives were usually filed as English, Scottish or Irish folk song, and the singers’ ethnicity was seldom marked. Those recordings still fed the second English folk revival of the 1960s and 1970s. The project Gypsy and Traveller Voices in Music Archives (Hazel Marsh, Esbjörn Wettermark, Tiffany Hore), working with a Romani and Traveller focus group, is making one such collection, at the Vaughan Williams Memorial Library in London, easier to find (The Conversation, 2024). The singers are on the Romanichal and Traveller song page.",
+          "Even what was recorded can drop out of sight in the catalogue. In Britain, songs recorded from Romani Gypsy and Traveller singers and held in national and regional sound archives were usually filed as English, Scottish or Irish folk song, and the singers’ ethnicity was seldom marked. Those recordings still fed the second English folk revival of the 1960s and 1970s. The project Gypsy and Traveller Voices in Music Archives (Hazel Marsh, Esbjörn Wettermark, Tiffany Hore) works with a Romani and Traveller focus group to make one such collection, held at the Vaughan Williams Memorial Library in London, easier to find (The Conversation, 2024). The singers appear on the Romanichal and Traveller song page.",
         ],
       },
       {
@@ -156,22 +156,22 @@ export const TRADITION_PATCHES: Record<
     extraAbout: [
       "Elias Akselsen was born in Årnes, Norway, in 1947. Store norske leksikon calls him the foremost representative of the music of the romanifolk in Norway, a music that came fully into public view at the end of the 1990s. As a young man he went to Sweden, where he came to know the troubadours Cornelis Vreeswijk and Fred Åkerström (NRK, 2010).",
       "His repertoire mixes secular and religious songs of Scandinavian and American origin, always sung in Norwegian or Swedish. He sings at church services, at dance-band fairs and on the Norwegian folk-music stage (Nordic Council, Music Prize nominee 2019).",
-      "He received NRK’s folk music prize in 2001, has held a Norwegian state artist’s grant since 2010, and received Arts Council Norway’s honorary award for 2023. At that award he said that some of the songs he had brought back could not be performed until 1992, and that he remembered his father being fined for singing at a market in Solør (Kulturdirektoratet, 2023).",
+      "He received NRK’s folk music prize in 2001, has held a Norwegian state artist’s grant since 2010, and received Arts Council Norway’s honorary award for 2023. On receiving the award he said: “We have brought out songs that were forbidden to perform until 1992.” He also said that as a child he remembered his father being fined for singing at a market in Solør (Kulturdirektoratet, 2023; translated from Norwegian).",
     ],
   },
   kalbelia: {
     extraAbout: [
       "UNESCO inscribed “Kalbelia folk songs and dances of Rajasthan” on the Representative List of the Intangible Cultural Heritage of Humanity in 2010 (decision 5.COM 6.16, nomination file 00340, submitted by India).",
-      "The nomination file describes the music this way. Women dance in black flowing skirts and imitate the movement of a snake. Men play the khanjari, a percussion instrument of wood and hide, and the poongi, a wind instrument made from a gourd and once played to catch snakes. The file also names the one-sided frame drum (chang or daph), the Loor dance performed at Holi, and the Matku dance.",
+      "The nomination file describes the tradition this way. Women dance in black flowing skirts and imitate the movement of a snake. Men play the khanjari, a percussion instrument of wood and hide, and the poongi, a wind instrument made from a gourd and once played to catch snakes. The file also names the one-sided frame drum (chang or daph), the Loor dance performed at Holi, and the Matku dance.",
       "According to the same file, the songs carry mythological stories, singers often improvise lyrics in performance, and the tradition is passed on orally, with no texts or training manuals. The community traces its origin to Guru Kanni Pavji of the Nath sect. After wildlife law ended snake handling as a trade, many Kalbelia took other work. The file places them today mainly in the districts of Jodhpur, Jaisalmer, Jalore and Barmer, and in Jaipur and Pushkar.",
-      "The UNESCO text is the nomination that India submitted. Joncheere’s research, filed above, dates the public women’s dance to the early 1980s. Read the two side by side.",
+      "The UNESCO text is the nomination that India submitted. Joncheere’s research, cited above, dates the public women’s dance to the early 1980s. Read the two side by side.",
     ],
   },
   "russian-romani": {
     extraAbout: [
       "The professional choir began on a noble estate. In the 1770s Count Alexei Orlov had Ivan Sokolov form a choir from Romani serfs on his estate near Moscow. Sources give 1774 or 1775, and Anna Piotrowska calls this first choir semi-legendary. The singers were freed in 1807 and moved to Moscow. Under Ivan’s nephew Ilya Sokolov the ensemble became known as the Sokolovsky choir, the model for the choirs that followed (Piotrowska 2022; Council of Europe factsheet on Romani history).",
       "Choirs were organised along family lines, and leadership usually passed down the male line. Families such as the Sokolovs and the Shishkins became musical dynasties. After the war of 1812 the choirs moved from estates and officers’ gatherings into taverns and restaurants. Moscow’s Yar restaurant became famous for them (Piotrowska 2022; Scott 2008; Russian Commission for UNESCO).",
-      "Theatre Romen grew out of the choir world. Georgy and Ivan Lebedev, from hereditary choir families, proposed a Romani theatre studio. The Indo-Romen studio opened in Moscow in January 1931 and became Theatre Romen after its first production, Life on Wheels. Its first plays were by Romani playwrights and performed in Romani. From 1937, under Mikhail Yanshin, it added Russian and foreign classics in Russian (Theatre Romen; Russian Commission for UNESCO). In Leningrad, about forty Romani performers joined the Ethnographic Theatre in 1929 (Piotrowska 2022).",
+      "Theatre Romen grew out of the choir world. Georgy and Ivan Lebedev, from hereditary choir families, proposed a Romani theatre studio. The Indo-Romen studio opened in Moscow in January 1931 and became Theatre Romen after its first production, Life on Wheels. Its first plays were written by Romani playwrights and performed in Romani. From 1937, under Mikhail Yanshin, it added Russian and foreign classics in Russian (Theatre Romen; Russian Commission for UNESCO). In Leningrad, about forty Romani performers joined the Ethnographic Theatre in 1929 (Piotrowska 2022).",
     ],
   },
   "german-sinti-song": {
@@ -1318,7 +1318,7 @@ export const NEW_SOURCES: {
         credit: "Kulturdirektoratet (Arts Council Norway)",
         year: "2023",
         url: "https://www.kulturdirektoratet.no/aktuelt/elias-akselsen-faar-kulturraadets-aerespris-for-2023",
-        used: "Reisende: honorary award 2023; Akselsen’s own words that some songs could not be performed until 1992 and that his father was fined for singing at a market in Solør.",
+        used: "Reisende: honorary award 2023; Akselsen’s own words (translated): songs “forbidden to perform until 1992”; as a child he remembered his father being fined for singing at a market in Solør. The source does not say who forbade them.",
       },
       {
         id: "nrk-akselsen-2010",
