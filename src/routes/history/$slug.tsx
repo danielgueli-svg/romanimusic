@@ -4,7 +4,6 @@ import { FiledClip, FiledPhoto } from "@/components/filed-media";
 import { getChapter } from "@/data/catalog";
 import { mediaOf } from "@/data/media";
 import { pageHead } from "@/lib/seo";
-import { JsonLd } from "@/components/json-ld";
 import { SITE_ORIGIN } from "@/lib/site";
 import { locChapter } from "@/i18n/content";
 import { useI18n } from "@/i18n/provider";
@@ -29,17 +28,18 @@ function HistoryChapter() {
   const { t, locale } = useI18n();
   const copy = locChapter(chapter, locale, t);
   return (
-    <SiteShell>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Article",
-          headline: copy.title,
-          description: copy.lede,
-          url: `${SITE_ORIGIN}/history/${chapter.slug}`,
-          inLanguage: locale,
-        }}
-      />
+    <SiteShell
+      ldEntity={{
+        "@type": "Article",
+        "@id": `${SITE_ORIGIN}/history/${chapter.slug}#article`,
+        headline: copy.title,
+        description: copy.lede,
+        url: `${SITE_ORIGIN}/history/${chapter.slug}`,
+        inLanguage: locale,
+        publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+      }}
+      ldPage={{ name: copy.title }}
+    >
       <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
         <p className="text-[0.65rem] font-medium uppercase tracking-[0.18em] text-mark">
           {copy.catalog}

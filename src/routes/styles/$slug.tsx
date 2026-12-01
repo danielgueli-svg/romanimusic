@@ -8,7 +8,6 @@ import { useI18n } from "@/i18n/provider";
 import { locChapter, locFamily, locPlaces, locRole, locTradition } from "@/i18n/content";
 import { GYPSY_JAZZ_HUB } from "@/lib/site";
 import { pageHead } from "@/lib/seo";
-import { JsonLd } from "@/components/json-ld";
 import { SITE_ORIGIN } from "@/lib/site";
 
 const STYLE_SLUG_ALIASES: Record<string, string> = {
@@ -52,17 +51,7 @@ function StylePage() {
   const hub = style.slug === "gypsy-jazz";
 
   return (
-    <SiteShell>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: style.name,
-          description: style.summary,
-          url: `${SITE_ORIGIN}/styles/${style.slug}`,
-          isPartOf: `${SITE_ORIGIN}/#website`,
-        }}
-      />
+    <SiteShell ldPage={{ type: "CollectionPage", name: style.name, description: style.summary }}>
       <article className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
         <ArchiveCrumb style={{ slug: style.slug, name: style.name }} />
         <h1 className="font-display text-4xl text-fg">{style.name}</h1>

@@ -9,7 +9,6 @@ import { artistSite } from "@/data/websites";
 import { useI18n } from "@/i18n/provider";
 import { locPlaces, locRole, locTradition } from "@/i18n/content";
 import { pageHead } from "@/lib/seo";
-import { JsonLd } from "@/components/json-ld";
 import { SITE_ORIGIN } from "@/lib/site";
 
 export const Route = createFileRoute("/artists/$slug")({
@@ -47,17 +46,17 @@ function ArtistPage() {
   const life = lifeOf(artist.slug);
 
   return (
-    <SiteShell>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Person",
-          name: artist.name,
-          description: artist.bio,
-          url: `${SITE_ORIGIN}/artists/${artist.slug}`,
-          jobTitle: artist.role,
-        }}
-      />
+    <SiteShell
+      ldEntity={{
+        "@type": "Person",
+        "@id": `${SITE_ORIGIN}/artists/${artist.slug}#person`,
+        name: artist.name,
+        description: artist.bio,
+        url: `${SITE_ORIGIN}/artists/${artist.slug}`,
+        jobTitle: artist.role,
+      }}
+      ldPage={{ type: "ProfilePage", name: artist.name }}
+    >
       <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
         <ArchiveCrumb
           style={tradition ? { slug: tradition.slug, name: tradition.name } : undefined}

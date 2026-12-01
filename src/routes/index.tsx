@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { SiteFooter } from "@/components/site-footer";
+import { JsonLd, siteGraph } from "@/components/json-ld";
 export const Route = createFileRoute("/")({
   component: PortalHome,
   head: () =>
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/")({
 function PortalHome() {
   return (
     <>
+      <JsonLd data={siteGraph("/", undefined, { name: "Romani Music" })} />
       <section className="flex min-h-dvh flex-col items-center justify-center bg-white px-8 py-16 text-center">
         <h1 className="font-display text-6xl leading-none text-neutral-950 sm:text-8xl">
           Romani Music

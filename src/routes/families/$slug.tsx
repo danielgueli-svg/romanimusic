@@ -16,7 +16,6 @@ import { useI18n } from "@/i18n/provider";
 import { locFamily, locTradition } from "@/i18n/content";
 import type { Locale } from "@/i18n/locales";
 import { pageHead } from "@/lib/seo";
-import { JsonLd } from "@/components/json-ld";
 import { SITE_ORIGIN } from "@/lib/site";
 import { mediaOf } from "@/data/media";
 
@@ -51,17 +50,17 @@ function FamilyPage() {
   const otherQuotes = (family.quotes ?? []).filter((q) => !/HVG/i.test(q.credit));
 
   return (
-    <SiteShell>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "MusicGroup",
-          name: family.name,
-          description: family.summary,
-          url: `${SITE_ORIGIN}/families/${family.slug}`,
-          genre: tradition?.name,
-        }}
-      />
+    <SiteShell
+      ldEntity={{
+        "@type": "MusicGroup",
+        "@id": `${SITE_ORIGIN}/families/${family.slug}#group`,
+        name: family.name,
+        description: family.summary,
+        url: `${SITE_ORIGIN}/families/${family.slug}`,
+        genre: tradition?.name,
+      }}
+      ldPage={{ name: family.name }}
+    >
       <article className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
         <ArchiveCrumb
           style={tradition ? { slug: tradition.slug, name: tradition.name } : undefined}
